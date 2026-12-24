@@ -1,0 +1,121 @@
+/* Base: fontes locais, reset, foco, utilitários. Na F1: global.css */
+
+@font-face {
+  font-family: 'Exo 2 Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('../vendor/fonts/exo-2-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800;
+  src: url('../vendor/fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  background: var(--c-bg);
+  color: var(--c-text);
+  scroll-padding-top: var(--nav-h);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--ff-sans);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-body);
+  line-height: var(--lh-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, p, ul, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+img, video, picture { display: block; max-width: 100%; }
+img { height: auto; }
+svg { display: block; flex: none; }
+
+/* Foco: anel de 2 px, deslocamento 3 px, amarelo no escuro e roxo no claro (12 §2.1 regra 6) */
+:focus-visible {
+  outline: 2px solid var(--c-accent-2);
+  outline-offset: 3px;
+}
+[tabindex="-1"]:focus { outline: none; }
+
+.sr-only {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Pular para o conteúdo: primeiro focável, visível ao receber foco */
+.pular {
+  position: fixed;
+  top: var(--s-2);
+  left: var(--s-2);
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: var(--s-4);
+  background: var(--c-accent-2);
+  color: var(--c-bg);
+  font-weight: var(--fw-button);
+  text-decoration: none;
+  border-radius: var(--r-1);
+  transform: translateY(-200%);
+}
+.pular:focus-visible { transform: none; outline-color: var(--c-text); }
+
+/* Layout comum */
+.container {
+  width: var(--container);
+  margin-inline: auto;
+}
+.grade {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  column-gap: var(--sp-gutter);
+}
+.secao {
+  position: relative;
+  padding-block: var(--sp-section);
+}
+main:focus { outline: none; }
+
+/* Títulos e textos (escala do 12 §2.2) */
+.titulo-display {
+  font-size: var(--fs-display);
+  line-height: var(--lh-display);
+  letter-spacing: var(--tr-display);
+  font-weight: var(--fw-display);
+}
+.titulo-secao {
+  font-size: var(--fs-h2);
+  line-height: var(--lh-h2);
+  letter-spacing: var(--tr-h2);
+  font-weight: var(--fw-display);
+}
+.lead {
+  font-size: var(--fs-lead);
+  line-height: var(--lh-lead);
+  color: var(--c-text-2);
+}
+.ponto { color: var(--c-accent-1); }
+
+/* O limite de 38ch de tokens.css vale para texto corrido; itens de lista que são mídia não têm limite */
+li[class], li:has(> .thumb) { max-width: none; }

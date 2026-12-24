@@ -1,0 +1,55 @@
+/* Seção 03 — Demonstrações em vídeo (12 §3.3; 13 §3.4.3). Na F1: Videos.module.css + Video.module.css */
+
+.video { position: relative; }
+.video__quadro { position: relative; transform-origin: 50% 50%; }
+.video__quadro video { background: var(--c-surface-1); }
+.video__cortina { display: none; }
+.fx-cortina .video__cortina {
+  display: block;
+  position: absolute;
+  inset: -1px;
+  z-index: 2;
+  background: var(--c-bg);
+  transform-origin: 50% 100%;
+}
+
+/* Barra de progresso de 2 px: amarela só enquanto o vídeo toca (destaque 2 da seção) */
+.video__barra { position: relative; height: 2px; margin-top: var(--s-4); background: var(--c-line); overflow: hidden; }
+.video__progresso { position: absolute; inset: 0; background: var(--c-text-3); transform-origin: 0 50%; transform: scaleX(0); }
+.tocando .video__progresso { background: var(--c-accent-2); }
+
+.video__controles { display: flex; align-items: center; gap: var(--s-3); margin-top: var(--s-4); }
+.video__tempo { font-variant-numeric: tabular-nums; }
+.video__botao .icone-pausar, .video__botao .icone-repetir { display: none; }
+.video__botao[data-estado="tocando"] .icone-tocar { display: none; }
+.video__botao[data-estado="tocando"] .icone-pausar { display: block; }
+.video__botao[data-estado="fim"] .icone-tocar { display: none; }
+.video__botao[data-estado="fim"] .icone-repetir { display: block; }
+.video__som .icone-som-ligado { display: none; }
+.video__som[aria-pressed="true"] .icone-som-ligado { display: block; }
+.video__som[aria-pressed="true"] .icone-som-mudo { display: none; }
+
+.video__legenda { display: flex; flex-direction: column; gap: var(--s-3); }
+/* NC-21: os rótulos dos vídeos do par carregam o estado ("animação explicativa"): degrau do corpo abaixo de 768 */
+@media (max-width: 767px) { .video__legenda > .rotulo { font-size: var(--fs-body); } }
+.video__nome { font-size: var(--fs-h3-sm); line-height: var(--lh-h3); letter-spacing: var(--tr-h3); font-weight: var(--fw-h3); }
+.video__texto { color: var(--c-text-2); }
+
+/* Peça Certa: tela ampla, 12 colunas */
+.video--amplo { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); }
+.video--amplo .video__legenda { margin-top: var(--s-6); }
+@media (min-width: 1024px) {
+  .video--amplo { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--sp-gutter); }
+  .video--amplo > .video__quadro, .video--amplo > .video__barra { grid-column: 1 / -1; }
+  .video--amplo > .video__controles { grid-column: 1 / 8; grid-row: 3; align-self: start; }
+  .video--amplo > .video__legenda { grid-column: 9 / -1; grid-row: 3; margin-top: var(--s-5); }
+}
+
+/* Par 16:9 (pedido do dono, 2026-12-24): Confeitaria e MDM refeitos em 1920x1080 — telas de computador ocupam o
+   quadro, telas de celular continuam num celular dentro do vídeo. Os dois lado a lado a partir de 768 px. */
+.videos__par { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-9); margin-top: var(--s-10); }
+.video--par { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; } /* sem esticar as linhas quando a outra legenda é mais alta */
+.video--par .video__legenda { margin-top: var(--s-5); }
+@media (min-width: 768px) {
+  .videos__par { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--sp-gutter); }
+}

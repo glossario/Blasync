@@ -1,0 +1,81 @@
+/* Tokens do design system: cópia literal de docs/equipe/12-designer-direcao.md §2.1–2.4.
+   Na F1 vira o arquivo global de variáveis (importado uma vez no App). Não editar valores aqui sem registro no 15. */
+
+/* 2.1 Cor */
+:root {
+  /* neutros escuros (C ≤ 0,021 em OKLCH, mesmo matiz do roxo; leem como neutro frio) */
+  --c-bg:          #06050D;  /* fundo (confirmo a proposta da F1) */
+  --c-surface-1:   #0E0D16;  /* painéis de texto sobre imagem, fundo de mídia carregando */
+  --c-surface-2:   #17151F;  /* molduras de celular e notebook */
+  --c-line:        #2B2934;  /* linhas decorativas: trilha, divisórias, borda de imagem */
+  --c-line-strong: #625F6C;  /* borda de componente (botão secundário, campo, ícone-botão) ≥ 3:1 */
+  --c-text:        #F3F2F5;
+  --c-text-2:      #B6B3BF;
+  --c-text-3:      #8D8A97;  /* rótulos mono, metadados */
+  /* neutros claros: só a seção 04 */
+  --c-paper:       #F2F1F4;
+  --c-paper-2:     #E6E4EA;
+  --c-ink:         #0B0A10;
+  --c-ink-2:       #4B4955;
+  --c-ink-3:       #6B6873;  /* só sobre --c-paper */
+  --c-line-light:  #D5D2DA;
+  --c-line-light-strong: #86838E; /* borda de componente no claro, só sobre --c-paper */
+  /* destaques (decisão do dono) */
+  --c-accent-1: #A020F0;  /* roxo: assinatura */
+  --c-accent-2: #FFD000;  /* amarelo: ação */
+}
+
+/* 2.2 Tipografia */
+:root {
+  --ff-sans: 'Exo 2 Variable', 'Exo 2', system-ui, sans-serif;
+  --ff-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
+  --fs-display: clamp(2.75rem, 1.914rem + 3.429vw, 7rem);    /* 44 → 80 @1440 → 112 teto; H1 do Hero e título do Contato */
+  --fs-h2:      clamp(2.25rem, 1.414rem + 3.429vw, 5rem);    /* 36 → 72 → 80; títulos de seção */
+  --fs-h3:      clamp(1.875rem, 1.457rem + 1.714vw, 3.5rem); /* 30 → 48 → 56; nome do projeto */
+  --fs-h3-sm:   clamp(1.625rem, 1.393rem + 0.952vw, 2.5rem); /* 26 → 36 → 40; MDM e legendas de vídeo */
+  --fs-lead:    clamp(1.0625rem, 0.993rem + 0.286vw, 1.5rem);/* 17 → 20 → 24 */
+  --fs-body:    clamp(1rem, 0.977rem + 0.095vw, 1.125rem);   /* 16 → 17 → 18 */
+  --fs-label:   clamp(0.6875rem, 0.664rem + 0.095vw, 0.8125rem); /* 11 → 12 → 13, mono, caixa-alta, tracking 0.1em */
+
+  --lh-display: 0.95;  --lh-h2: 1;  --lh-h3: 1.05;  --lh-lead: 1.4;  --lh-body: 1.55;  --lh-label: 1.3;
+  --tr-display: -0.03em; --tr-h2: -0.025em; --tr-h3: -0.02em; --tr-label: 0.1em;
+  --fw-display: 700; --fw-h3: 650; --fw-body: 400; --fw-label: 500; --fw-button: 600;
+}
+h1, h2, h3 { text-wrap: balance; }
+p, li, figcaption { text-wrap: pretty; max-width: 38ch; }
+
+/* 2.3 Espaço, grid, raio, borda, sombra */
+:root {
+  --s-1: .25rem; --s-2: .5rem; --s-3: .75rem; --s-4: 1rem; --s-5: 1.5rem; --s-6: 2rem;
+  --s-7: 3rem;   --s-8: 4rem;  --s-9: 6rem;   --s-10: 8rem;               /* base 4 px */
+  --sp-section: clamp(6rem, 3.586rem + 9.905vw, 12.5rem);  /* 96 @390 → 200 @1440 → teto */
+  --sp-margin:  clamp(1.25rem, -0.143rem + 5.714vw, 5rem); /* 20 @390 → 80 @1440 */
+  --sp-gutter:  clamp(1rem, 0.814rem + 0.762vw, 1.5rem);   /* 16 → 24 */
+  --sp-stack:   clamp(1.5rem, 0.943rem + 2.286vw, 3rem);   /* 24 → 48: entre título, texto e mídia */
+  --container:  min(100% - 2 * var(--sp-margin), 110rem);  /* 1760 px de teto (monitor alto) */
+
+  --r-1: 2px;  /* botão, campo, ícone-botão */
+  --r-2: 6px;  /* imagens, vídeos, painéis, visualização ampliada */
+  --r-3: 8px;  /* molduras de celular e notebook (o maior raio do site) */
+  --border: 1px solid var(--c-line);
+  --border-strong: 1px solid var(--c-line-strong);
+  --shadow: none;
+}
+
+/* 2.4 Movimento */
+:root {
+  --d-1: 160ms;  /* hover, troca de estado de botão */
+  --d-2: 320ms;  /* abrir/fechar busca e menu, navbar entra e sai */
+  --d-3: 640ms;  /* entradas de elementos (não ligadas ao scroll) */
+  --d-4: 900ms;  /* revelações de seção sem scrub */
+  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);   /* GSAP "expo.out" aproximado */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);   /* GSAP "power3.inOut" aproximado */
+}
+
+/* Derivados de execução do Front (não são tokens novos de design: só aplicação dos acima). */
+:root {
+  --nav-h: 64px;          /* 13 §3.3: 64 px celular */
+  --cols: 4;
+}
+@media (min-width: 768px) { :root { --cols: 8; } }
+@media (min-width: 1024px) { :root { --nav-h: 76px; --cols: 12; } }

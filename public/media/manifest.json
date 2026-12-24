@@ -1,0 +1,4552 @@
+{
+ "imagens": [
+  {
+   "id": "barbearia/img02",
+   "w": 520,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img02-480.avif"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img02-520.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img02-480.webp"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img02-520.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img03",
+   "w": 520,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img03-480.avif"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img03-520.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img03-480.webp"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img03-520.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img04",
+   "w": 520,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img04-480.avif"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img04-520.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img04-480.webp"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img04-520.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img05",
+   "w": 520,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img05-480.avif"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img05-520.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img05-480.webp"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img05-520.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img06",
+   "w": 520,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img06-480.avif"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img06-520.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img06-480.webp"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img06-520.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img07",
+   "w": 520,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img07-480.avif"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img07-520.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img07-480.webp"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img07-520.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img08",
+   "w": 520,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img08-480.avif"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img08-520.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img08-480.webp"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img08-520.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img09",
+   "w": 520,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img09-480.avif"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img09-520.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img09-480.webp"
+    },
+    {
+     "w": 520,
+     "src": "/media/barbearia/img09-520.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img10",
+   "w": 1440,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img10-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img10-960.avif"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img10-1440.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img10-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img10-960.webp"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img10-1440.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img11",
+   "w": 1440,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img11-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img11-960.avif"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img11-1440.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img11-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img11-960.webp"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img11-1440.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img12",
+   "w": 1380,
+   "h": 1180,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img12-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img12-960.avif"
+    },
+    {
+     "w": 1380,
+     "src": "/media/barbearia/img12-1380.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img12-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img12-960.webp"
+    },
+    {
+     "w": 1380,
+     "src": "/media/barbearia/img12-1380.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img13",
+   "w": 1440,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img13-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img13-960.avif"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img13-1440.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img13-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img13-960.webp"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img13-1440.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img14",
+   "w": 760,
+   "h": 1267,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img14-480.avif"
+    },
+    {
+     "w": 760,
+     "src": "/media/barbearia/img14-760.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img14-480.webp"
+    },
+    {
+     "w": 760,
+     "src": "/media/barbearia/img14-760.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img15",
+   "w": 1440,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img15-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img15-960.avif"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img15-1440.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img15-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img15-960.webp"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img15-1440.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img16",
+   "w": 1440,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img16-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img16-960.avif"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img16-1440.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img16-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img16-960.webp"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img16-1440.webp"
+    }
+   ]
+  },
+  {
+   "id": "barbearia/img17",
+   "w": 1440,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img17-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img17-960.avif"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img17-1440.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/barbearia/img17-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/barbearia/img17-960.webp"
+    },
+    {
+     "w": 1440,
+     "src": "/media/barbearia/img17-1440.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/03-inicio",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/03-inicio-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/03-inicio-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/03-inicio-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/03-inicio-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/04-busca",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/04-busca-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/04-busca-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/04-busca-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/04-busca-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/05-menu",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/05-menu-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/05-menu-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/05-menu-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/05-menu-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/06-bolo-exemplos",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/06-bolo-exemplos-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/06-bolo-exemplos-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/06-bolo-exemplos-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/06-bolo-exemplos-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/07-montador-tamanho",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/07-montador-tamanho-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/07-montador-tamanho-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/07-montador-tamanho-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/07-montador-tamanho-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/08-montador-sabores",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/08-montador-sabores-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/08-montador-sabores-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/08-montador-sabores-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/08-montador-sabores-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/09-montador-adicionais",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/09-montador-adicionais-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/09-montador-adicionais-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/09-montador-adicionais-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/09-montador-adicionais-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/10-sacola",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/10-sacola-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/10-sacola-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/10-sacola-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/10-sacola-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/11-entrega",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/11-entrega-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/11-entrega-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/11-entrega-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/11-entrega-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/12-resumo",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/12-resumo-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/12-resumo-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/12-resumo-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/12-resumo-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/13-resumo-aviso",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/13-resumo-aviso-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/13-resumo-aviso-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/13-resumo-aviso-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/13-resumo-aviso-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/14-pedido-enviado-alerta",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/14-pedido-enviado-alerta-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/14-pedido-enviado-alerta-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/14-pedido-enviado-alerta-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/14-pedido-enviado-alerta-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/15-pedido-acompanhamento",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/15-pedido-acompanhamento-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/15-pedido-acompanhamento-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/15-pedido-acompanhamento-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/15-pedido-acompanhamento-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/17-painel-aprovar",
+   "w": 1200,
+   "h": 755,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/17-painel-aprovar-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/confeitaria/17-painel-aprovar-960.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/confeitaria/17-painel-aprovar-1200.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/17-painel-aprovar-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/confeitaria/17-painel-aprovar-960.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/confeitaria/17-painel-aprovar-1200.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/18-painel-pedido",
+   "w": 1200,
+   "h": 755,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/18-painel-pedido-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/confeitaria/18-painel-pedido-960.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/confeitaria/18-painel-pedido-1200.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/18-painel-pedido-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/confeitaria/18-painel-pedido-960.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/confeitaria/18-painel-pedido-1200.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/19-aprovado-alerta",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/19-aprovado-alerta-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/19-aprovado-alerta-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/19-aprovado-alerta-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/19-aprovado-alerta-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/20-pix",
+   "w": 600,
+   "h": 1298,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/20-pix-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/20-pix-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/20-pix-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/confeitaria/20-pix-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/21-painel-tamanhos",
+   "w": 1200,
+   "h": 755,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/21-painel-tamanhos-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/confeitaria/21-painel-tamanhos-960.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/confeitaria/21-painel-tamanhos-1200.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/21-painel-tamanhos-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/confeitaria/21-painel-tamanhos-960.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/confeitaria/21-painel-tamanhos-1200.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/22-painel-categoria",
+   "w": 1200,
+   "h": 755,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/22-painel-categoria-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/confeitaria/22-painel-categoria-960.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/confeitaria/22-painel-categoria-1200.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/22-painel-categoria-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/confeitaria/22-painel-categoria-960.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/confeitaria/22-painel-categoria-1200.webp"
+    }
+   ]
+  },
+  {
+   "id": "confeitaria/24-painel-financeiro",
+   "w": 1200,
+   "h": 755,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/24-painel-financeiro-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/confeitaria/24-painel-financeiro-960.avif"
+    },
+    {
+     "w": 1200,
+     "src": "/media/confeitaria/24-painel-financeiro-1200.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/confeitaria/24-painel-financeiro-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/confeitaria/24-painel-financeiro-960.webp"
+    },
+    {
+     "w": 1200,
+     "src": "/media/confeitaria/24-painel-financeiro-1200.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/01_analisando",
+   "w": 576,
+   "h": 229,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/01_analisando-480.avif"
+    },
+    {
+     "w": 576,
+     "src": "/media/diagnostico/01_analisando-576.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/01_analisando-480.webp"
+    },
+    {
+     "w": 576,
+     "src": "/media/diagnostico/01_analisando-576.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/02_pronto",
+   "w": 576,
+   "h": 229,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/02_pronto-480.avif"
+    },
+    {
+     "w": 576,
+     "src": "/media/diagnostico/02_pronto-576.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/02_pronto-480.webp"
+    },
+    {
+     "w": 576,
+     "src": "/media/diagnostico/02_pronto-576.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/03_visao_geral",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/03_visao_geral-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/03_visao_geral-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/03_visao_geral-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/03_visao_geral-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/03_visao_geral-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/03_visao_geral-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/03_visao_geral-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/03_visao_geral-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/04_visao_geral_alertas",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/04_visao_geral_alertas-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/04_visao_geral_alertas-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/04_visao_geral_alertas-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/04_visao_geral_alertas-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/04_visao_geral_alertas-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/04_visao_geral_alertas-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/04_visao_geral_alertas-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/04_visao_geral_alertas-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/05_bateria",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/05_bateria-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/05_bateria-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/05_bateria-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/05_bateria-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/05_bateria-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/05_bateria-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/05_bateria-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/05_bateria-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/06_memoria",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/06_memoria-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/06_memoria-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/06_memoria-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/06_memoria-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/06_memoria-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/06_memoria-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/06_memoria-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/06_memoria-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/07_memoria_unidades",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/07_memoria_unidades-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/07_memoria_unidades-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/07_memoria_unidades-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/07_memoria_unidades-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/07_memoria_unidades-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/07_memoria_unidades-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/07_memoria_unidades-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/07_memoria_unidades-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/08_processador_rede",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/08_processador_rede-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/08_processador_rede-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/08_processador_rede-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/08_processador_rede-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/08_processador_rede-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/08_processador_rede-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/08_processador_rede-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/08_processador_rede-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/09_windows_seguranca",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/09_windows_seguranca-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/09_windows_seguranca-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/09_windows_seguranca-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/09_windows_seguranca-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/09_windows_seguranca-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/09_windows_seguranca-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/09_windows_seguranca-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/09_windows_seguranca-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/10_eventos_drivers",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/10_eventos_drivers-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/10_eventos_drivers-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/10_eventos_drivers-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/10_eventos_drivers-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/10_eventos_drivers-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/10_eventos_drivers-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/10_eventos_drivers-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/10_eventos_drivers-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/11_diagnostico",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/11_diagnostico-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/11_diagnostico-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/11_diagnostico-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/11_diagnostico-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/11_diagnostico-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/11_diagnostico-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/11_diagnostico-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/11_diagnostico-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/12_diagnostico_passos",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/12_diagnostico_passos-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/12_diagnostico_passos-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/12_diagnostico_passos-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/12_diagnostico_passos-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/12_diagnostico_passos-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/12_diagnostico_passos-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/12_diagnostico_passos-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/12_diagnostico_passos-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/13_falhas",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/13_falhas-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/13_falhas-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/13_falhas-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/13_falhas-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/13_falhas-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/13_falhas-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/13_falhas-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/13_falhas-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/14_falhas_detalhe",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/14_falhas_detalhe-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/14_falhas_detalhe-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/14_falhas_detalhe-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/14_falhas_detalhe-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/14_falhas_detalhe-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/14_falhas_detalhe-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/14_falhas_detalhe-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/14_falhas_detalhe-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/15_relatorio",
+   "w": 2000,
+   "h": 1125,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/15_relatorio-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/15_relatorio-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/15_relatorio-1600.avif"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/15_relatorio-2000.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/15_relatorio-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/diagnostico/15_relatorio-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/diagnostico/15_relatorio-1600.webp"
+    },
+    {
+     "w": 2000,
+     "src": "/media/diagnostico/15_relatorio-2000.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/16_limpeza_medindo",
+   "w": 656,
+   "h": 509,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/16_limpeza_medindo-480.avif"
+    },
+    {
+     "w": 656,
+     "src": "/media/diagnostico/16_limpeza_medindo-656.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/16_limpeza_medindo-480.webp"
+    },
+    {
+     "w": 656,
+     "src": "/media/diagnostico/16_limpeza_medindo-656.webp"
+    }
+   ]
+  },
+  {
+   "id": "diagnostico/17_limpeza_lista",
+   "w": 656,
+   "h": 509,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/17_limpeza_lista-480.avif"
+    },
+    {
+     "w": 656,
+     "src": "/media/diagnostico/17_limpeza_lista-656.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/diagnostico/17_limpeza_lista-480.webp"
+    },
+    {
+     "w": 656,
+     "src": "/media/diagnostico/17_limpeza_lista-656.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/claro/01_lista_demandas",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/01_lista_demandas-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/01_lista_demandas-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/01_lista_demandas-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/01_lista_demandas-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/01_lista_demandas-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/01_lista_demandas-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/claro/02_antes_de_sincronizar",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/02_antes_de_sincronizar-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/02_antes_de_sincronizar-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/02_antes_de_sincronizar-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/02_antes_de_sincronizar-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/02_antes_de_sincronizar-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/02_antes_de_sincronizar-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/claro/03_nova_tarefa_agidesk",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/03_nova_tarefa_agidesk-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/03_nova_tarefa_agidesk-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/03_nova_tarefa_agidesk-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/03_nova_tarefa_agidesk-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/03_nova_tarefa_agidesk-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/03_nova_tarefa_agidesk-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/claro/04_concluir_comentario_publico",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/04_concluir_comentario_publico-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/04_concluir_comentario_publico-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/04_concluir_comentario_publico-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/04_concluir_comentario_publico-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/04_concluir_comentario_publico-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/04_concluir_comentario_publico-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/claro/05_apontamentos",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/05_apontamentos-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/05_apontamentos-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/05_apontamentos-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/05_apontamentos-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/05_apontamentos-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/05_apontamentos-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/claro/06_meta_horas_agidesk",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/06_meta_horas_agidesk-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/06_meta_horas_agidesk-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/06_meta_horas_agidesk-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/06_meta_horas_agidesk-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/06_meta_horas_agidesk-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/06_meta_horas_agidesk-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/claro/07_lembrete",
+   "w": 620,
+   "h": 620,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/07_lembrete-480.avif"
+    },
+    {
+     "w": 620,
+     "src": "/media/gestor-demandas/claro/07_lembrete-620.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/07_lembrete-480.webp"
+    },
+    {
+     "w": 620,
+     "src": "/media/gestor-demandas/claro/07_lembrete-620.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/claro/08_config_agidesk",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/08_config_agidesk-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/08_config_agidesk-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/08_config_agidesk-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/08_config_agidesk-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/08_config_agidesk-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/08_config_agidesk-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/claro/09_feriados_extra",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/09_feriados_extra-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/09_feriados_extra-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/09_feriados_extra-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/claro/09_feriados_extra-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/claro/09_feriados_extra-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/claro/09_feriados_extra-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/escuro/01_lista_demandas",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/01_lista_demandas-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/01_lista_demandas-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/01_lista_demandas-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/01_lista_demandas-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/01_lista_demandas-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/01_lista_demandas-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/escuro/02_antes_de_sincronizar",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/02_antes_de_sincronizar-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/02_antes_de_sincronizar-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/02_antes_de_sincronizar-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/02_antes_de_sincronizar-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/02_antes_de_sincronizar-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/02_antes_de_sincronizar-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/escuro/03_nova_tarefa_agidesk",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/03_nova_tarefa_agidesk-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/03_nova_tarefa_agidesk-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/03_nova_tarefa_agidesk-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/03_nova_tarefa_agidesk-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/03_nova_tarefa_agidesk-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/03_nova_tarefa_agidesk-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/escuro/04_concluir_comentario_publico",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/04_concluir_comentario_publico-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/04_concluir_comentario_publico-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/04_concluir_comentario_publico-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/04_concluir_comentario_publico-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/04_concluir_comentario_publico-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/04_concluir_comentario_publico-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/escuro/05_apontamentos",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/05_apontamentos-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/05_apontamentos-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/05_apontamentos-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/05_apontamentos-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/05_apontamentos-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/05_apontamentos-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/escuro/06_meta_horas_agidesk",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/06_meta_horas_agidesk-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/06_meta_horas_agidesk-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/06_meta_horas_agidesk-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/06_meta_horas_agidesk-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/06_meta_horas_agidesk-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/06_meta_horas_agidesk-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/escuro/07_lembrete",
+   "w": 620,
+   "h": 620,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/07_lembrete-480.avif"
+    },
+    {
+     "w": 620,
+     "src": "/media/gestor-demandas/escuro/07_lembrete-620.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/07_lembrete-480.webp"
+    },
+    {
+     "w": 620,
+     "src": "/media/gestor-demandas/escuro/07_lembrete-620.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/escuro/08_config_agidesk",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/08_config_agidesk-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/08_config_agidesk-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/08_config_agidesk-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/08_config_agidesk-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/08_config_agidesk-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/08_config_agidesk-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "gestor-demandas/escuro/09_feriados_extra",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/09_feriados_extra-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/09_feriados_extra-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/09_feriados_extra-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/gestor-demandas/escuro/09_feriados_extra-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/gestor-demandas/escuro/09_feriados_extra-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/gestor-demandas/escuro/09_feriados_extra-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/01_login",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/01_login-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/01_login-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/01_login-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/01_login-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/01_login-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/01_login-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/02_aguardando",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/02_aguardando-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/02_aguardando-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/02_aguardando-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/02_aguardando-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/02_aguardando-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/02_aguardando-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/03_start",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/03_start-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/03_start-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/03_start-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/03_start-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/03_start-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/03_start-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/04_programar",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/04_programar-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/04_programar-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/04_programar-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/04_programar-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/04_programar-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/04_programar-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/05_em_uso",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/05_em_uso-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/05_em_uso-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/05_em_uso-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/05_em_uso-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/05_em_uso-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/05_em_uso-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/06_kanban",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/06_kanban-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/06_kanban-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/06_kanban-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/06_kanban-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/06_kanban-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/06_kanban-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/07_modo_tv",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/07_modo_tv-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/07_modo_tv-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/07_modo_tv-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/07_modo_tv-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/07_modo_tv-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/07_modo_tv-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/08_celular",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/08_celular-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/08_celular-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/08_celular-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/08_celular-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/08_celular-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/08_celular-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/09_agenda",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/09_agenda-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/09_agenda-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/09_agenda-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/09_agenda-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/09_agenda-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/09_agenda-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/10_manutencao",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/10_manutencao-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/10_manutencao-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/10_manutencao-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/10_manutencao-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/10_manutencao-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/10_manutencao-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/11_preventiva_marcar",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/11_preventiva_marcar-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/11_preventiva_marcar-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/11_preventiva_marcar-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/11_preventiva_marcar-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/11_preventiva_marcar-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/11_preventiva_marcar-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/12_preventivas_aprovar",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/12_preventivas_aprovar-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/12_preventivas_aprovar-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/12_preventivas_aprovar-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/12_preventivas_aprovar-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/12_preventivas_aprovar-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/12_preventivas_aprovar-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/13_indicadores",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/13_indicadores-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/13_indicadores-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/13_indicadores-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/13_indicadores-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/13_indicadores-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/13_indicadores-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/14_revisar",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/14_revisar-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/14_revisar-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/14_revisar-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/14_revisar-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/14_revisar-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/14_revisar-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/15_pausas",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/15_pausas-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/15_pausas-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/15_pausas-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/15_pausas-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/15_pausas-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/15_pausas-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/16_hplcs",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/16_hplcs-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/16_hplcs-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/16_hplcs-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/16_hplcs-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/16_hplcs-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/16_hplcs-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/17_acessos",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/17_acessos-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/17_acessos-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/17_acessos-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/17_acessos-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/17_acessos-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/17_acessos-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "kanban/18_trilha",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/kanban/18_trilha-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/18_trilha-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/18_trilha-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/kanban/18_trilha-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/kanban/18_trilha-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/kanban/18_trilha-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "marca/blasync-baner",
+   "w": 2056,
+   "h": 765,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/marca/blasync-baner-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/marca/blasync-baner-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/marca/blasync-baner-1600.avif"
+    },
+    {
+     "w": 2056,
+     "src": "/media/marca/blasync-baner-2056.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/marca/blasync-baner-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/marca/blasync-baner-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/marca/blasync-baner-1600.webp"
+    },
+    {
+     "w": 2056,
+     "src": "/media/marca/blasync-baner-2056.webp"
+    }
+   ]
+  },
+  {
+   "id": "marca/blasync-insta",
+   "w": 1254,
+   "h": 1254,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/marca/blasync-insta-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/marca/blasync-insta-960.avif"
+    },
+    {
+     "w": 1254,
+     "src": "/media/marca/blasync-insta-1254.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/marca/blasync-insta-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/marca/blasync-insta-960.webp"
+    },
+    {
+     "w": 1254,
+     "src": "/media/marca/blasync-insta-1254.webp"
+    }
+   ]
+  },
+  {
+   "id": "marca/blasync-simbolo",
+   "w": 600,
+   "h": 460,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/marca/blasync-simbolo-480.avif"
+    },
+    {
+     "w": 600,
+     "src": "/media/marca/blasync-simbolo-600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/marca/blasync-simbolo-480.webp"
+    },
+    {
+     "w": 600,
+     "src": "/media/marca/blasync-simbolo-600.webp"
+    }
+   ]
+  },
+  {
+   "id": "marca/blasync-wordmark",
+   "w": 899,
+   "h": 176,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/marca/blasync-wordmark-480.avif"
+    },
+    {
+     "w": 899,
+     "src": "/media/marca/blasync-wordmark-899.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/marca/blasync-wordmark-480.webp"
+    },
+    {
+     "w": 899,
+     "src": "/media/marca/blasync-wordmark-899.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/blasync_login",
+   "w": 1774,
+   "h": 887,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/blasync_login-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/blasync_login-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mdm/blasync_login-1600.avif"
+    },
+    {
+     "w": 1774,
+     "src": "/media/mdm/blasync_login-1774.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/blasync_login-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/blasync_login-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mdm/blasync_login-1600.webp"
+    },
+    {
+     "w": 1774,
+     "src": "/media/mdm/blasync_login-1774.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/cards/mdm_01",
+   "w": 1080,
+   "h": 1350,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_01-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_01-960.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_01-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_01-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_01-960.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_01-1080.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/cards/mdm_02",
+   "w": 1080,
+   "h": 1350,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_02-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_02-960.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_02-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_02-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_02-960.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_02-1080.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/cards/mdm_03",
+   "w": 1080,
+   "h": 1350,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_03-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_03-960.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_03-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_03-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_03-960.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_03-1080.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/cards/mdm_04",
+   "w": 1080,
+   "h": 1350,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_04-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_04-960.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_04-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_04-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_04-960.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_04-1080.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/cards/mdm_05",
+   "w": 1080,
+   "h": 1350,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_05-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_05-960.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_05-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_05-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_05-960.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_05-1080.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/cards/mdm_06",
+   "w": 1080,
+   "h": 1350,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_06-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_06-960.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_06-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_06-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_06-960.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_06-1080.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/cards/mdm_07",
+   "w": 1080,
+   "h": 1350,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_07-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_07-960.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_07-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_07-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_07-960.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_07-1080.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/cards/mdm_08",
+   "w": 1080,
+   "h": 1350,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_08-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_08-960.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_08-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_08-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_08-960.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_08-1080.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/cards/mdm_09",
+   "w": 1080,
+   "h": 1350,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_09-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_09-960.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_09-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_09-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_09-960.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_09-1080.webp"
+    }
+   ]
+  },
+  {
+   "id": "mdm/cards/mdm_10",
+   "w": 1080,
+   "h": 1350,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_10-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_10-960.avif"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_10-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mdm/cards/mdm_10-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mdm/cards/mdm_10-960.webp"
+    },
+    {
+     "w": 1080,
+     "src": "/media/mdm/cards/mdm_10-1080.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/01_login",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/01_login-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/01_login-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/01_login-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/01_login-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/01_login-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/01_login-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/02_agenda",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/02_agenda-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/02_agenda-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/02_agenda-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/02_agenda-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/02_agenda-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/02_agenda-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/03_horario",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/03_horario-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/03_horario-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/03_horario-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/03_horario-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/03_horario-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/03_horario-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/04_pedido",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/04_pedido-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/04_pedido-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/04_pedido-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/04_pedido-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/04_pedido-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/04_pedido-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/05_avulsa",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/05_avulsa-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/05_avulsa-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/05_avulsa-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/05_avulsa-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/05_avulsa-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/05_avulsa-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/06_minhas",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/06_minhas-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/06_minhas-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/06_minhas-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/06_minhas-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/06_minhas-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/06_minhas-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/07_aprovacao",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/07_aprovacao-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/07_aprovacao-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/07_aprovacao-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/07_aprovacao-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/07_aprovacao-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/07_aprovacao-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/08_link_email",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/08_link_email-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/08_link_email-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/08_link_email-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/08_link_email-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/08_link_email-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/08_link_email-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/09_visao",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/09_visao-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/09_visao-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/09_visao-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/09_visao-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/09_visao-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/09_visao-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/10_confirmacao",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/10_confirmacao-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/10_confirmacao-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/10_confirmacao-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/10_confirmacao-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/10_confirmacao-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/10_confirmacao-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/11_viagens",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/11_viagens-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/11_viagens-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/11_viagens-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/11_viagens-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/11_viagens-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/11_viagens-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/12_grade_grupo",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/12_grade_grupo-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/12_grade_grupo-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/12_grade_grupo-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/12_grade_grupo-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/12_grade_grupo-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/12_grade_grupo-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/13_cadastros",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/13_cadastros-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/13_cadastros-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/13_cadastros-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/13_cadastros-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/13_cadastros-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/13_cadastros-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/14_custos",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/14_custos-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/14_custos-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/14_custos-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/14_custos-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/14_custos-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/14_custos-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/15_mensagens",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/15_mensagens-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/15_mensagens-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/15_mensagens-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/15_mensagens-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/15_mensagens-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/15_mensagens-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/16_inicio_ti",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/16_inicio_ti-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/16_inicio_ti-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/16_inicio_ti-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/16_inicio_ti-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/16_inicio_ti-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/16_inicio_ti-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/17_usuarios",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/17_usuarios-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/17_usuarios-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/17_usuarios-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/17_usuarios-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/17_usuarios-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/17_usuarios-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/18_historico",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/18_historico-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/18_historico-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/18_historico-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/18_historico-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/18_historico-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/18_historico-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/20_extra_aprovacoes",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/20_extra_aprovacoes-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/20_extra_aprovacoes-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/20_extra_aprovacoes-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/20_extra_aprovacoes-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/20_extra_aprovacoes-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/20_extra_aprovacoes-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/21_extra_detalhe",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/21_extra_detalhe-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/21_extra_detalhe-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/21_extra_detalhe-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/21_extra_detalhe-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/21_extra_detalhe-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/21_extra_detalhe-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/22_extra_moto",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/22_extra_moto-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/22_extra_moto-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/22_extra_moto-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/22_extra_moto-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/22_extra_moto-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/22_extra_moto-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/23_extra_motoristas",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/23_extra_motoristas-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/23_extra_motoristas-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/23_extra_motoristas-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/23_extra_motoristas-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/23_extra_motoristas-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/23_extra_motoristas-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/24_extra_solicitacoes",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/24_extra_solicitacoes-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/24_extra_solicitacoes-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/24_extra_solicitacoes-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/24_extra_solicitacoes-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/24_extra_solicitacoes-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/24_extra_solicitacoes-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/25_extra_exibicao",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/25_extra_exibicao-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/25_extra_exibicao-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/25_extra_exibicao-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/25_extra_exibicao-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/25_extra_exibicao-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/25_extra_exibicao-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "mobilab/26_extra_ajuda",
+   "w": 1600,
+   "h": 900,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/26_extra_ajuda-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/26_extra_ajuda-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/26_extra_ajuda-1600.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/mobilab/26_extra_ajuda-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/mobilab/26_extra_ajuda-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/mobilab/26_extra_ajuda-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "peca-certa/01_carregando",
+   "w": 2560,
+   "h": 1600,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/01_carregando-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/01_carregando-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/01_carregando-1600.avif"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/01_carregando-2400.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/01_carregando-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/01_carregando-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/01_carregando-1600.webp"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/01_carregando-2400.webp"
+    }
+   ]
+  },
+  {
+   "id": "peca-certa/02_computador_detectado",
+   "w": 2560,
+   "h": 1600,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/02_computador_detectado-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/02_computador_detectado-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/02_computador_detectado-1600.avif"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/02_computador_detectado-2400.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/02_computador_detectado-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/02_computador_detectado-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/02_computador_detectado-1600.webp"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/02_computador_detectado-2400.webp"
+    }
+   ]
+  },
+  {
+   "id": "peca-certa/03_memoria_jogos",
+   "w": 2560,
+   "h": 1600,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/03_memoria_jogos-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/03_memoria_jogos-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/03_memoria_jogos-1600.avif"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/03_memoria_jogos-2400.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/03_memoria_jogos-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/03_memoria_jogos-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/03_memoria_jogos-1600.webp"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/03_memoria_jogos-2400.webp"
+    }
+   ]
+  },
+  {
+   "id": "peca-certa/04_memoria_escritorio",
+   "w": 2560,
+   "h": 1600,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/04_memoria_escritorio-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/04_memoria_escritorio-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/04_memoria_escritorio-1600.avif"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/04_memoria_escritorio-2400.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/04_memoria_escritorio-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/04_memoria_escritorio-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/04_memoria_escritorio-1600.webp"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/04_memoria_escritorio-2400.webp"
+    }
+   ]
+  },
+  {
+   "id": "peca-certa/05_memoria_edicao",
+   "w": 2560,
+   "h": 1600,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/05_memoria_edicao-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/05_memoria_edicao-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/05_memoria_edicao-1600.avif"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/05_memoria_edicao-2400.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/05_memoria_edicao-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/05_memoria_edicao-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/05_memoria_edicao-1600.webp"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/05_memoria_edicao-2400.webp"
+    }
+   ]
+  },
+  {
+   "id": "peca-certa/06_armazenamento_jogos",
+   "w": 2560,
+   "h": 1600,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/06_armazenamento_jogos-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/06_armazenamento_jogos-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/06_armazenamento_jogos-1600.avif"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/06_armazenamento_jogos-2400.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/06_armazenamento_jogos-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/06_armazenamento_jogos-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/06_armazenamento_jogos-1600.webp"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/06_armazenamento_jogos-2400.webp"
+    }
+   ]
+  },
+  {
+   "id": "peca-certa/07_processador_jogos",
+   "w": 2560,
+   "h": 1600,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/07_processador_jogos-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/07_processador_jogos-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/07_processador_jogos-1600.avif"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/07_processador_jogos-2400.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/07_processador_jogos-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/07_processador_jogos-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/07_processador_jogos-1600.webp"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/07_processador_jogos-2400.webp"
+    }
+   ]
+  },
+  {
+   "id": "peca-certa/08_placa_mae_jogos",
+   "w": 2560,
+   "h": 2358,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/08_placa_mae_jogos-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/08_placa_mae_jogos-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/08_placa_mae_jogos-1600.avif"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/08_placa_mae_jogos-2400.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/08_placa_mae_jogos-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/08_placa_mae_jogos-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/08_placa_mae_jogos-1600.webp"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/08_placa_mae_jogos-2400.webp"
+    }
+   ]
+  },
+  {
+   "id": "peca-certa/09_meu_computador",
+   "w": 2560,
+   "h": 1610,
+   "avif": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/09_meu_computador-480.avif"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/09_meu_computador-960.avif"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/09_meu_computador-1600.avif"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/09_meu_computador-2400.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 480,
+     "src": "/media/peca-certa/09_meu_computador-480.webp"
+    },
+    {
+     "w": 960,
+     "src": "/media/peca-certa/09_meu_computador-960.webp"
+    },
+    {
+     "w": 1600,
+     "src": "/media/peca-certa/09_meu_computador-1600.webp"
+    },
+    {
+     "w": 2400,
+     "src": "/media/peca-certa/09_meu_computador-2400.webp"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "confeitaria",
+   "w": 1920,
+   "h": 1080,
+   "orientacao": "horizontal",
+   "mp4": "/media/video/confeitaria.mp4",
+   "webm": "/media/video/confeitaria.webm",
+   "poster": {
+    "avif": "/media/video/confeitaria-poster.avif",
+    "webp": "/media/video/confeitaria-poster.webp"
+   }
+  },
+  {
+   "id": "mdm",
+   "w": 1920,
+   "h": 1080,
+   "orientacao": "horizontal",
+   "mp4": "/media/video/mdm.mp4",
+   "webm": "/media/video/mdm.webm",
+   "poster": {
+    "avif": "/media/video/mdm-poster.avif",
+    "webp": "/media/video/mdm-poster.webp"
+   }
+  },
+  {
+   "id": "peca-certa",
+   "w": 1920,
+   "h": 1080,
+   "orientacao": "horizontal",
+   "mp4": "/media/video/peca-certa.mp4",
+   "webm": "/media/video/peca-certa.webm",
+   "poster": {
+    "avif": "/media/video/peca-certa-poster.avif",
+    "webp": "/media/video/peca-certa-poster.webp"
+   }
+  },
+  {
+   "id": "institucional",
+   "w": 720,
+   "h": 1280,
+   "orientacao": "vertical",
+   "mp4": "/media/video/institucional.mp4",
+   "webm": "/media/video/institucional.webm",
+   "poster": {
+    "avif": "/media/video/institucional-poster.avif",
+    "webp": "/media/video/institucional-poster.webp"
+   }
+  }
+ ],
+ "vetores": [
+  {
+   "id": "marca/blasync-wordmark-clara",
+   "svg": "/media/marca/blasync-wordmark-clara.svg",
+   "w": 2400,
+   "h": 427
+  }
+ ]
+}

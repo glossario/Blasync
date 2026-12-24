@@ -1,0 +1,72 @@
+/* Seção 01 — Hero, Modelo C (12 §3.1; 13 §3.4.1). Na F1: Hero.module.css */
+
+.hero {
+  min-height: 100svh;
+  padding-top: calc(var(--nav-h) + var(--s-7));
+  padding-bottom: var(--s-9);
+}
+.hero__grade { row-gap: var(--s-8); align-items: start; }
+
+.hero__texto {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.hero__simbolo { width: 64px; margin-bottom: var(--s-6); }
+.hero__texto .rotulo { margin-bottom: var(--s-5); }
+.hero__titulo { margin-bottom: var(--s-6); max-width: 12ch; }
+.hero__texto .lead { margin-bottom: var(--s-7); }
+.hero__botao { width: 100%; }
+
+/* Mosaico */
+.hero__mosaico {
+  grid-column: 1 / -1;
+  position: relative;
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  column-gap: var(--sp-gutter);
+  row-gap: var(--sp-gutter);
+}
+.peca { position: relative; }
+.peca--a { grid-column: 1 / -1; grid-row: 1; z-index: 1; }
+.peca--b { display: none; }
+.peca--d { display: none; }
+.peca--c {
+  position: absolute;
+  z-index: 3;
+  right: 0;
+  top: calc(56.25cqi - var(--s-9));
+  width: min(30cqi, 180px);
+}
+
+@media (min-width: 768px) {
+  .hero__titulo { max-width: 16ch; }
+  .hero__botao { width: auto; min-width: 14rem; }
+  .hero__simbolo { width: 96px; }
+  .hero__mosaico { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+  .peca--a { grid-column: 1 / 7; }
+  /* tablet: o celular sai da grade para a margem direita */
+  .peca--c { right: 0; top: calc(var(--s-8) * -1); width: min(22cqi, 170px); }
+}
+
+@media (min-width: 1024px) {
+  .hero { display: flex; align-items: center; }
+  .hero > .container { width: var(--container); }
+  .hero__texto { grid-column: 1 / 6; padding-top: var(--s-6); }
+  .hero__titulo { max-width: none; }
+  .hero__simbolo { width: 116px; margin-bottom: var(--s-8); }
+  .hero__mosaico { grid-column: 6 / -1; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .peca--a { grid-column: 1 / -1; }
+  .peca--b { display: block; grid-column: 1 / 5; grid-row: 2; z-index: 1; }
+  .peca--c { top: calc(56.25cqi - 4.5rem); right: 3%; width: min(24cqi, 180px); }
+}
+
+@media (min-width: 1920px) {
+  /* Com o título no teto de 112 px, 5 colunas partem "Do" sozinho numa linha: o texto ganha a 6ª coluna */
+  .hero__texto { grid-column: 1 / 7; }
+  .hero__mosaico { grid-column: 7 / -1; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .peca--b { grid-column: 1 / 4; }
+  .peca--d { display: block; grid-column: 4 / -1; grid-row: 2; z-index: 2; align-self: start; margin-left: calc(-1 * var(--s-6)); }
+}

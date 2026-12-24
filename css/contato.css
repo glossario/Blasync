@@ -1,0 +1,96 @@
+/* Seção 05 — Contato e CTA, rodapé e visualização ampliada (12 §3.5; 13 §3.4.5, §3.4.0). Na F1: Contato.module.css, Rodape.module.css, Lightbox.module.css */
+
+.contato { background: var(--c-bg); }
+.contato__grade { position: relative; z-index: 3; row-gap: var(--s-8); align-items: center; }
+.contato__texto { grid-column: 1 / -1; display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-6); }
+.contato__titulo { max-width: 13ch; }
+.contato__titulo .ponto { color: var(--c-accent-1); }
+.contato__acoes { display: flex; flex-direction: column; gap: var(--s-4); width: 100%; margin-top: var(--s-6); }
+.contato__acoes .btn { width: 100%; }
+.contato__simbolo { grid-column: 1 / -1; width: clamp(4rem, 20vw, 6.25rem); order: -1; }
+
+@media (min-width: 768px) {
+  .contato__acoes { flex-direction: row; width: auto; }
+  .contato__acoes .btn { width: auto; min-width: 12.5rem; }
+  .contato__acoes .btn--primario { min-width: 18.75rem; }
+}
+@media (min-width: 1024px) {
+  .contato__texto { grid-column: 1 / 8; }
+  .contato__simbolo { grid-column: 9 / -1; order: 0; width: min(100%, 300px); justify-self: center; }
+}
+
+/* Dark Mode Reveal da emenda 04 → 05: a camada só existe com o efeito ligado (classe .fx-revelar, posta pelo JS) */
+.contato__revelar { display: none; }
+.fx-revelar { background: var(--c-paper); }
+.fx-revelar .contato__revelar {
+  display: block;
+  position: absolute;
+  z-index: 1; /* acima da Galeria (isolation: isolate em galeria.css) e abaixo de .contato__grade (3) */
+  left: 0;
+  right: 0;
+  top: -100svh;
+  bottom: 0;
+  background: var(--c-bg);
+  pointer-events: none;
+}
+
+/* Trilha no Contato: desce até a altura do botão WhatsApp e dobra 90° até ele */
+.trilha--contato .trilha__linha { bottom: auto; height: var(--trilha-fim, 100%); }
+.trilha--contato .trilha__progresso { bottom: auto; height: var(--trilha-fim, 100%); }
+.trilha__dobra {
+  position: absolute;
+  top: var(--trilha-fim, 0);
+  left: var(--x);
+  width: var(--trilha-dobra, 0);
+  height: 1px;
+  background: var(--c-line-strong);
+}
+
+/* ---------- Rodapé mínimo (R67) ---------- */
+.rodape { background: var(--c-bg); padding-bottom: var(--s-8); }
+.rodape__grade {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-5);
+  align-items: center;
+  padding-top: var(--s-7);
+  border-top: var(--border);
+}
+.rodape__wordmark { width: 7.5rem; }
+.rodape__privacidade { color: var(--c-text-3); font-size: var(--fs-label); line-height: var(--lh-body); max-width: 60ch; }
+.rodape__topo { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; min-width: 44px; text-decoration: none; justify-self: start; }
+.rodape__topo svg { width: 14px; height: 14px; }
+@media (min-width: 1024px) {
+  .rodape__grade { grid-template-columns: auto 1fr auto; column-gap: var(--s-8); }
+  .rodape__privacidade { grid-column: 1 / -1; grid-row: 2; }
+  .rodape__topo { justify-self: end; }
+  .rodape__copia { justify-self: center; }
+}
+
+/* ---------- Visualização ampliada ---------- */
+.lightbox {
+  width: 100vw;
+  max-width: none;
+  height: 100svh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--c-bg);
+  color: var(--c-text);
+}
+.lightbox::backdrop { background: var(--c-bg); }
+.lightbox__conteudo { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100%; padding: var(--s-5) var(--sp-margin); gap: var(--s-4); }
+.lightbox__palco { display: flex; align-items: center; justify-content: center; min-height: 0; touch-action: pan-y; }
+.lightbox__palco picture { display: flex; justify-content: center; max-width: 100%; max-height: 100%; height: 100%; }
+.lightbox__palco img { width: auto; height: auto; max-width: min(100%, var(--max-w, 100%)); max-height: 100%; object-fit: contain; border: var(--border); border-radius: var(--r-2); }
+.lightbox__barra { display: flex; align-items: center; gap: var(--s-3); flex-wrap: wrap; }
+.lightbox__legenda { margin-right: auto; max-width: 60ch; color: var(--c-text-2); text-transform: none; letter-spacing: 0; font-family: var(--ff-sans); font-size: var(--fs-body); }
+.lightbox__contador { min-width: 7ch; text-align: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .lightbox[open] .lightbox__palco picture { animation: lightbox-entra var(--d-2) var(--ease-out); }
+}
+@keyframes lightbox-entra {
+  from { opacity: 0; transform: scale(.98); }
+  to { opacity: 1; transform: none; }
+}

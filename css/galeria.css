@@ -1,0 +1,111 @@
+/* Seção 04 — Galeria de interfaces, a única seção clara (12 §3.4; 13 §3.4.4). Na F1: Galeria.module.css, Carrossel.module.css */
+
+.galeria {
+  background: var(--c-paper);
+  color: var(--c-ink);
+  overflow-x: clip;
+  /* NC-03: contexto de empilhamento próprio. Os z-index do mosaico e do carrossel ficam presos aqui dentro e a camada
+     do Dark Mode Reveal (z-index 1 no Contato) passa por cima da Galeria inteira */
+  isolation: isolate;
+}
+.galeria .rotulo { color: var(--c-ink-3); }
+.galeria :focus-visible { outline-color: var(--c-accent-1); }
+.galeria .midia { background: var(--c-paper-2); border-color: var(--c-line-light); }
+.galeria .trilha__linha { background: var(--c-line-light); }
+.galeria .trilha__progresso { background: var(--c-ink-3); }
+.galeria .trilha__no { background: var(--c-line-light-strong); }
+.galeria .trilha__indice { color: var(--c-ink-3); }
+.galeria .icon-btn { color: var(--c-ink); border-color: var(--c-line-light-strong); }
+@media (hover: hover) and (pointer: fine) {
+  .galeria .icon-btn:not([disabled]):hover { background: var(--c-paper-2); }
+}
+
+/* ---------- Leque → carrossel ---------- */
+.galeria__palco { position: relative; margin-bottom: var(--sp-section); }
+/* As cartas que sangram para a margem passam por cima da trilha (z-index 2) */
+.carrossel { --carta: min(77vw, 20rem); position: relative; z-index: 3; }
+@media (min-width: 768px) { .carrossel { --carta: clamp(20rem, 39vw, 35rem); } }
+
+.carrossel__trilho {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  padding-inline: calc(50% - var(--carta) / 2);
+  padding-block: var(--s-9) var(--s-10);
+  perspective: 1200px;
+  scrollbar-width: none;
+}
+.carrossel__trilho::-webkit-scrollbar { display: none; }
+.carrossel__trilho:focus-visible { outline-offset: -4px; }
+.em-leque .carrossel__trilho { overflow-x: hidden; }
+/* NC-16 (D-T10): sem profundidade (reduced-motion) as cartas ganham a calha do grid entre si */
+.carrossel--plano .carrossel__trilho { gap: var(--sp-gutter); }
+
+.carrossel__slide {
+  flex: none;
+  width: var(--carta);
+  scroll-snap-align: center;
+  position: relative;
+}
+/* Giro contínuo: cópias das cartas antes e depois das reais. No leque elas somem (o leque só abre as reais) */
+.carrossel__slide--clone { transition: opacity 0.35s ease; }
+.em-leque .carrossel__slide--clone { opacity: 0; pointer-events: none; }
+.fx-leque .carrossel__slide { transform-origin: 50% 120%; }
+.carrossel__carta { transform-origin: 50% 50%; }
+
+.carrossel__controles {
+  position: relative;
+  z-index: 11; /* acima do trilho (posicionado) e das cartas com profundidade */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-5);
+  margin-top: calc(-1 * var(--s-8));
+}
+.carrossel__contador { color: var(--c-ink-2); min-width: 7ch; text-align: center; }
+
+@media (max-width: 767px) {
+  .carrossel__slide.so-desktop { display: none; }
+  .carrossel__trilho { padding-block: var(--s-8) var(--s-9); }
+}
+
+/* ---------- Mosaico (proporções alternadas, sobreposições de 24–40 px) ---------- */
+.mosaico { row-gap: var(--s-7); align-items: start; }
+/* max-width: none anula o limite de 38ch que tokens.css aplica a li */
+.mosaico__item { position: relative; grid-column: 1 / -1; max-width: none; }
+.mosaico__item:nth-child(2n) { grid-column: 2 / -1; margin-top: calc(-1 * var(--s-6)); z-index: 2; }
+.mosaico__item--alto { grid-column: 1 / 3 !important; margin-top: 0 !important; }
+
+@media (min-width: 768px) {
+  .mosaico__item { grid-column: span 4; }
+  .mosaico__item:nth-child(2n) { grid-column: span 4; margin-top: var(--s-8); }
+  .mosaico__item--alto { grid-column: span 2 !important; }
+}
+@media (min-width: 1024px) {
+  /* Especificidade 0,2,0 para vencer o :nth-child(2n) do tablet */
+  .mosaico__item, .mosaico__item:nth-child(2n) { margin-top: 0; z-index: auto; }
+  .mosaico__item.mosaico__item--1 { grid-column: 1 / 5; grid-row: 1; }
+  .mosaico__item.mosaico__item--2 { grid-column: 5 / 10; grid-row: 1; margin-top: var(--s-8); margin-left: calc(-1 * var(--s-6)); z-index: 2; }
+  .mosaico__item.mosaico__item--3 { grid-column: 11 / -1 !important; grid-row: 1; }
+  .mosaico__item.mosaico__item--4 { grid-column: 1 / 5; grid-row: 2; margin-top: var(--s-6); }
+  .mosaico__item.mosaico__item--5 { grid-column: 5 / 10; grid-row: 2; margin-left: calc(-1 * var(--s-5)); margin-top: var(--s-9); z-index: 2; }
+  .mosaico__item.mosaico__item--6 { grid-column: 10 / -1; grid-row: 2; margin-top: calc(-1 * var(--s-6)); z-index: 3; }
+  .mosaico__item.mosaico__item--7 { grid-column: 1 / 6; grid-row: 3; }
+  .mosaico__item.mosaico__item--8 { grid-column: 7 / -1; grid-row: 3; margin-left: calc(-1 * var(--s-6)); margin-top: var(--s-8); z-index: 2; }
+  .mosaico__item.mosaico__item--9 { grid-column: 3 / 8; grid-row: 4; margin-top: calc(-1 * var(--s-6)); z-index: 3; }
+}
+
+/* ---------- Carrossel de telas no celular (pedido do dono, 2026-12-24) ---------- */
+.galeria__celulares { margin-bottom: var(--sp-section); }
+.cabecalho-sub { display: flex; flex-direction: column; gap: var(--s-3); }
+.galeria__subtitulo { font-size: var(--fs-h3-sm); line-height: var(--lh-h3); letter-spacing: var(--tr-h3); font-weight: var(--fw-h3); }
+.carrossel--celulares { --carta: min(58vw, 14rem); }
+@media (min-width: 768px) { .carrossel--celulares { --carta: clamp(13rem, 17vw, 16.25rem); } }
+.carrossel--celulares .carrossel__trilho { padding-block: var(--s-7) var(--s-6); }
+/* os botões ficam fora da área de rolagem e acima dela (o trilho é posicionado e cobria os botões) */
+.carrossel--celulares .carrossel__controles { position: relative; z-index: 11; margin-top: 0; }
+.carrossel--celulares .moldura-celular { display: block; }
+.carrossel--celulares .moldura-celular > .midia { display: block; }

@@ -1,0 +1,18 @@
+Dependências locais do protótipo (nenhuma é pedida a CDN; R90)
+
+gsap.min.js e ScrollTrigger.min.js — GSAP 3.15.1 (pacote npm "gsap")
+  Licença: "Standard no-charge license" da GreenSock (texto no cabeçalho dos próprios arquivos).
+  Uso gratuito, inclusive comercial, conforme os termos da licença padrão vigentes em 2026-12-20.
+  As URLs que aparecem nos comentários desses arquivos são só avisos de licença; o navegador não as acessa.
+
+lenis.min.js, lenis.min.js.map, lenis.css — Lenis 1.3.32 (pacote npm "lenis")
+  Licença: MIT (texto em LICENCA-lenis-MIT.txt).
+
+fonts/exo-2-latin-wght-normal.woff2 — Exo 2 variável, subconjunto latino (pacote npm "@fontsource-variable/exo-2" 5.3.1)
+  Licença: SIL Open Font License 1.1 (texto em fonts/LICENCA-exo-2-OFL.txt).
+
+fonts/jetbrains-mono-latin-wght-normal.woff2 — JetBrains Mono variável, subconjunto latino
+  (pacote npm "@fontsource-variable/jetbrains-mono" 5.3.1)
+  Licença: SIL Open Font License 1.1 (texto em fonts/LICENCA-jetbrains-mono-OFL.txt).
+
+Os arquivos foram instalados com npm num diretório temporário e copiados sem alteração.

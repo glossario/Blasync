@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-marca-clara="b">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blasync | Estúdio digital de sistemas e aplicações</title>
+  <meta name="description" content="Estúdio digital que projeta e desenvolve sistemas web, painéis de gestão e aplicativos. Veja oito projetos em telas e vídeos.">
+  <meta name="theme-color" content="#06050D">
+  <meta name="media-prefix" content="public">
+  <!-- Marca clara (12b): o dono escolheu a opção B em 2026-12-20 (escura com triângulo e TECHNOLOGY em roxo, só sobre --c-paper).
+       O atributo data-marca-clara="b" foi ligado fora do Front, junto com a decisão (registro no 14 e no 17-correcoes-front).
+       O SVG da B vem do manifest (vetores: marca/blasync-wordmark-clara). Prévia das outras, só para revisão: ?marca-clara=a|c -->
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="vendor/fonts/exo-2-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/lenis.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/projetos.css">
+  <link rel="stylesheet" href="css/videos.css">
+  <link rel="stylesheet" href="css/galeria.css">
+  <link rel="stylesheet" href="css/contato.css">
+</head>
+<body>
+  <!-- Ícones (SVG próprio, traço em currentColor). Na F1: componente Icone -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-seta-direita" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
+    <symbol id="i-seta-esquerda" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
+    <symbol id="i-seta-baixo" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
+    <symbol id="i-seta-cima" viewBox="0 0 24 24"><path d="M12 20V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
+    <symbol id="i-seta-diagonal" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
+    <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M15.5 15.5L21 21" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
+    <symbol id="i-fechar" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
+    <symbol id="i-tocar" viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></symbol>
+    <symbol id="i-pausar" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+    <symbol id="i-repetir" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
+    <symbol id="i-som-mudo" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/></symbol>
+    <symbol id="i-som-ligado" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.75"/></symbol>
+  </svg>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="navbar" id="navbar">
+    <div class="navbar__barra container">
+      <a class="navbar__marca" href="#inicio">
+        <span class="navbar__wordmark midia-solta" data-img="marca/blasync-wordmark" data-alt="Blasync Technology" data-eager data-sizes="120px" style="--ar: 899 / 176"></span>
+      </a>
+      <nav class="navbar__nav" aria-label="Principal">
+        <ul class="navbar__lista" id="menu-painel">
+          <li><a class="navbar__link" href="#projetos">Projetos</a></li>
+          <li><a class="navbar__link" href="#videos">Vídeos</a></li>
+          <li><a class="navbar__link" href="#galeria">Galeria</a></li>
+          <li><a class="navbar__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="busca" id="busca">
+        <button class="icon-btn busca__botao" type="button" aria-expanded="false" aria-controls="busca-painel" aria-label="Buscar">
+          <svg aria-hidden="true" focusable="false"><use href="#i-lupa"/></svg>
+        </button>
+        <div class="busca__painel" id="busca-painel">
+          <label class="sr-only" for="busca-campo">Buscar projeto por nome, categoria ou tipo de negócio</label>
+          <input class="busca__campo" id="busca-campo" type="search" role="combobox" aria-expanded="false" aria-controls="busca-lista" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Buscar projeto" tabindex="-1">
+          <ul class="busca__lista" id="busca-lista" role="listbox" aria-label="Projetos encontrados" data-lenis-prevent hidden></ul>
+          <p class="sr-only" id="busca-status" aria-live="polite"></p>
+        </div>
+      </div>
+      <button class="icon-btn navbar__menu-botao" type="button" aria-expanded="false" aria-controls="menu-painel" aria-label="Abrir menu">
+        <svg class="icone-abrir" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+        <svg class="icone-fechar" aria-hidden="true" focusable="false"><use href="#i-fechar"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+
+    <!-- ===================== 01 · HERO ===================== -->
+    <section id="inicio" class="secao hero" aria-labelledby="hero-titulo">
+      <div class="trilha" aria-hidden="true">
+        <span class="trilha__linha"></span><span class="trilha__progresso"></span>
+        <span class="trilha__no" style="top: calc(var(--nav-h) + var(--s-9))"><span class="trilha__indice">01</span></span>
+      </div>
+      <div class="container grade hero__grade">
+        <div class="hero__texto">
+          <div class="hero__simbolo midia-solta" data-img="marca/blasync-simbolo" data-alt="Símbolo da Blasync" data-eager data-sizes="(min-width: 1024px) 116px, (min-width: 768px) 96px, 64px" style="--ar: 600 / 460"></div>
+          <p class="rotulo">01 / Blasync Technology</p>
+          <h1 class="hero__titulo titulo-display" id="hero-titulo">Do laboratório à barbearia, sistemas sob medida<span class="ponto">.</span></h1>
+          <p class="lead">Estúdio digital que projeta e desenvolve sistemas web, painéis de gestão e aplicativos. Veja oito projetos em telas e vídeos.</p>
+          <a class="btn btn--primario hero__botao" href="#projetos">Ver projetos <svg class="btn__seta" aria-hidden="true" focusable="false"><use href="#i-seta-baixo"/></svg></a>
+        </div>
+        <div class="hero__mosaico">
+          <figure class="peca peca--a">
+            <div class="peca__midia midia" data-img="mobilab/09_visao" data-eager data-prioridade data-alt="Mobilab: visão geral com as viagens do dia e solicitações aguardando confirmação" data-sizes="(min-width: 1980px) 1020px, (min-width: 1024px) 52vw, (min-width: 768px) 70vw, 90vw" style="--ar: 1600 / 900"></div>
+          </figure>
+          <figure class="peca peca--b">
+            <div class="peca__midia midia" data-img="kanban/07_modo_tv" data-eager data-min="1024" data-alt="Quadro de Análises em modo TV: situação dos equipamentos HPLC, UPLC, CG e IR" data-sizes="(min-width: 1980px) 590px, 33vw" style="--ar: 1600 / 900"></div>
+          </figure>
+          <figure class="peca peca--c">
+            <div class="peca__midia moldura-celular">
+              <div class="midia" data-img="barbearia/img02" data-eager data-alt="Agendamento da barbearia no celular: escolha do serviço, passo 1 de 5" data-sizes="180px" style="--ar: 520 / 1125"></div>
+            </div>
+          </figure>
+          <figure class="peca peca--d">
+            <div class="peca__midia midia" data-img="diagnostico/03_visao_geral" data-min="1920" data-alt="Diagnóstico do Computador: visão geral" data-sizes="440px" style="--ar: 2000 / 1125"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 02 · PROJETOS PRINCIPAIS ===================== -->
+    <section id="projetos" class="secao projetos" aria-labelledby="projetos-titulo">
+      <div class="trilha" aria-hidden="true">
+        <span class="trilha__linha"></span><span class="trilha__progresso"></span>
+        <span class="trilha__no" style="top: var(--sp-section)"><span class="trilha__indice">02</span></span>
+      </div>
+      <div class="container cabecalho-secao">
+        <p class="rotulo">02 / Projetos</p>
+        <h2 class="titulo-secao" id="projetos-titulo">Projetos principais<span class="ponto">.</span></h2>
+      </div>
+
+      <!-- 01 Mobilab -->
+      <article class="projeto projeto--mobilab" id="p-mobilab" aria-labelledby="p-mobilab-nome">
+        <div class="trilha trilha--projeto" aria-hidden="true"><span class="trilha__no"><span class="trilha__indice">01</span></span></div>
+        <div class="container grade">
+          <div class="palco">
+            <div class="projeto__texto">
+              <p class="rotulo">01 · Mobilidade corporativa · sistema web</p>
+              <h3 class="projeto__nome" id="p-mobilab-nome" tabindex="-1">Mobilab<span class="ponto">.</span></h3>
+              <p class="projeto__desc">Pedido, aprovação e acompanhamento de corridas de táxi e moto corporativos entre unidades, com custos por setor e trilha de auditoria.</p>
+              <p class="rotulo projeto__estado">Demonstração · dados fictícios</p>
+            </div>
+            <div class="palco__quadro">
+              <div class="palco__camada palco__camada--1 midia is-ativa" data-img="mobilab/09_visao" data-alt="Mobilab: visão geral com as viagens do dia e solicitações aguardando confirmação" data-sizes="(min-width: 1980px) 1760px, 90vw" style="--ar: 1600 / 900"></div>
+              <div class="palco__camada palco__camada--2 midia" data-img="mobilab/02_agenda" data-alt="Mobilab: agenda semanal de viagens" data-sizes="(min-width: 1980px) 1760px, (min-width: 768px) 90vw, 66vw" style="--ar: 1600 / 900"></div>
+              <div class="palco__camada palco__camada--3 midia" data-img="mobilab/14_custos" data-min="768" data-alt="Mobilab: custos por setor no mês" data-sizes="(min-width: 1980px) 1760px, 90vw" style="--ar: 1600 / 900"></div>
+            </div>
+            <div class="palco__controles">
+              <button class="icon-btn" type="button" data-palco="anterior" aria-label="Tela anterior do Mobilab"><svg aria-hidden="true" focusable="false"><use href="#i-seta-esquerda"/></svg></button>
+              <p class="rotulo palco__contador" aria-live="polite">1 / 3</p>
+              <button class="icon-btn" type="button" data-palco="proximo" aria-label="Próxima tela do Mobilab"><svg aria-hidden="true" focusable="false"><use href="#i-seta-direita"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 Quadro de Análises -->
+      <article class="projeto projeto--quadro" id="p-quadro" aria-labelledby="p-quadro-nome">
+        <div class="trilha trilha--projeto" aria-hidden="true"><span class="trilha__no"><span class="trilha__indice">02</span></span></div>
+        <div class="container grade">
+          <div class="projeto__texto">
+            <p class="rotulo">02 · Laboratório · equipamentos de análise</p>
+            <h3 class="projeto__nome" id="p-quadro-nome" tabindex="-1">Quadro de Análises<span class="ponto">.</span></h3>
+            <p class="projeto__desc">Uso, programação e manutenção dos equipamentos HPLC, UPLC, CG e IR num quadro só, com agenda, modo TV, celular e indicadores.</p>
+            <p class="rotulo projeto__estado">Projeto de interface · telas de projeção</p>
+          </div>
+          <div class="quadro__agenda midia" data-img="kanban/09_agenda" data-alt="Quadro de Análises: agenda do dia por equipamento" data-sizes="(min-width: 1980px) 1170px, (min-width: 1024px) 59vw, 90vw" style="--ar: 1600 / 900"></div>
+          <div class="quadro__celular midia" data-img="kanban/08_celular" data-alt="Quadro de Análises em dois celulares: quadro de equipamentos e início de uso" data-sizes="(min-width: 1980px) 720px, (min-width: 1024px) 37vw, 75vw" style="--ar: 1600 / 900"></div>
+          <div class="quadro__cadastro midia" data-img="kanban/16_hplcs" data-alt="Quadro de Análises: cadastro de equipamentos com os tipos HPLC, UPLC, CG e IR" data-sizes="(min-width: 1980px) 720px, (min-width: 1024px) 37vw, 90vw" style="--ar: 1600 / 900; --max: 960px"></div>
+        </div>
+      </article>
+
+      <!-- 03 Diagnóstico do Computador -->
+      <article class="projeto projeto--diagnostico" id="p-diagnostico" aria-labelledby="p-diagnostico-nome">
+        <div class="trilha trilha--projeto" aria-hidden="true"><span class="trilha__no"><span class="trilha__indice">03</span></span></div>
+        <div class="container grade">
+          <div class="projeto__texto">
+            <p class="rotulo">03 · Suporte de TI · aplicativo desktop</p>
+            <h3 class="projeto__nome" id="p-diagnostico-nome" tabindex="-1">Diagnóstico do Computador<span class="ponto">.</span></h3>
+            <p class="projeto__desc">Lê bateria, memória, discos, Windows e eventos do computador, aponta a causa provável de telas azuis e gera o relatório para o chamado.</p>
+            <p class="rotulo projeto__estado">Demonstração</p>
+          </div>
+          <div class="diag__figura brilho">
+            <div class="midia" data-img="diagnostico/11_diagnostico" data-alt="Diagnóstico do Computador: diagnóstico de tela azul com a causa provável e o que fazer" data-sizes="(min-width: 1980px) 1170px, (min-width: 1024px) 59vw, 90vw" style="--ar: 2000 / 1125"></div>
+            <div class="diag__dialogo diag__dialogo--pronto midia" data-img="diagnostico/02_pronto" data-alt="Diálogo do Diagnóstico do Computador: diagnóstico pronto, aberto no navegador" data-sizes="288px" style="--ar: 576 / 229"></div>
+            <div class="diag__dialogo diag__dialogo--limpeza midia" data-img="diagnostico/17_limpeza_lista" data-alt="Diálogo de limpeza de disco com os itens selecionados" data-sizes="328px" style="--ar: 656 / 509"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04 Confeitaria -->
+      <article class="projeto projeto--confeitaria" id="p-confeitaria" aria-labelledby="p-confeitaria-nome">
+        <div class="trilha trilha--projeto" aria-hidden="true"><span class="trilha__no"><span class="trilha__indice">04</span></span></div>
+        <div class="container grade">
+          <div class="projeto__texto">
+            <p class="rotulo">04 · Confeitaria · encomendas on-line e painel</p>
+            <h3 class="projeto__nome" id="p-confeitaria-nome" tabindex="-1">Confeitaria<span class="ponto">.</span></h3>
+            <p class="projeto__desc">O cliente monta o bolo, escolhe a data e envia o orçamento. A confeitaria aprova, recebe o sinal por PIX e acompanha o financeiro.</p>
+            <p class="rotulo projeto__estado">Projeto entregue</p>
+          </div>
+          <div class="confeitaria__painel midia" data-img="confeitaria/18-painel-pedido" data-alt="Painel da confeitaria: pedido aguardando aprovação" data-sizes="(min-width: 1980px) 1020px, (min-width: 1024px) 52vw, 90vw" style="--ar: 1200 / 755"></div>
+          <ul class="escada brilho" tabindex="0" aria-label="Telas do celular do cliente" data-lenis-prevent-horizontal>
+            <li class="escada__celular moldura-celular"><div class="midia" data-img="confeitaria/03-inicio" data-alt="Site de encomendas da confeitaria no celular: tela inicial com as categorias" data-sizes="(min-width: 1024px) 220px, 240px" style="--ar: 600 / 1298"></div></li>
+            <li class="escada__celular moldura-celular"><div class="midia" data-img="confeitaria/08-montador-sabores" data-alt="Montador do bolo no celular: escolha da massa e dos recheios" data-sizes="(min-width: 1024px) 220px, 240px" style="--ar: 600 / 1298"></div></li>
+            <li class="escada__celular moldura-celular"><div class="midia" data-img="confeitaria/12-resumo" data-alt="Resumo do orçamento do bolo antes do envio" data-sizes="(min-width: 1024px) 220px, 240px" style="--ar: 600 / 1298"></div></li>
+          </ul>
+          <p class="rotulo escada__indicador" aria-hidden="true">1 / 3</p>
+        </div>
+      </article>
+
+      <!-- 05 Barbearia -->
+      <article class="projeto projeto--barbearia" id="p-barbearia" aria-labelledby="p-barbearia-nome">
+        <div class="trilha trilha--projeto" aria-hidden="true"><span class="trilha__no"><span class="trilha__indice">05</span></span></div>
+        <div class="container grade">
+          <div class="projeto__texto">
+            <p class="rotulo">05 · Barbearia · agendamento e gestão</p>
+            <h3 class="projeto__nome" id="p-barbearia-nome" tabindex="-1">Barbearia<span class="ponto">.</span></h3>
+            <p class="projeto__desc">Agendamento em cinco passos pelo celular, pagamento por PIX e produtos para retirar. No painel: agenda, caixa e comissões da equipe.</p>
+            <p class="rotulo projeto__estado">Projeto entregue · marca Blasync · dados fictícios</p>
+          </div>
+          <div class="barbearia__painel midia" data-img="barbearia/img16" data-alt="Painel da barbearia: relatório de comissões por profissional" data-sizes="(min-width: 1980px) 1020px, (min-width: 1024px) 52vw, 90vw" style="--ar: 1440 / 900"></div>
+          <ul class="barbearia__celulares brilho">
+            <li class="barbearia__celular moldura-celular"><div class="midia" data-img="barbearia/img03" data-alt="Barbearia no celular: escolha do profissional, passo 2 de 5" data-sizes="(min-width: 768px) 180px, 110px" style="--ar: 520 / 1125"></div></li>
+            <li class="barbearia__celular moldura-celular"><div class="midia" data-img="barbearia/img05" data-alt="Barbearia no celular: valor do serviço e pagamento por PIX" data-sizes="(min-width: 768px) 180px, 110px" style="--ar: 520 / 1125"></div></li>
+            <li class="barbearia__celular moldura-celular"><div class="midia" data-img="barbearia/img09" data-alt="Painel do barbeiro no celular: bloquear a agenda" data-sizes="(min-width: 768px) 180px, 110px" style="--ar: 520 / 1125"></div></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 06 Gestor de Demandas -->
+      <article class="projeto projeto--gestor" id="p-gestor" aria-labelledby="p-gestor-nome">
+        <div class="trilha trilha--projeto" aria-hidden="true"><span class="trilha__no"><span class="trilha__indice">06</span></span></div>
+        <div class="container grade">
+          <div class="projeto__texto">
+            <p class="rotulo">06 · Gestão interna de TI · aplicativo desktop</p>
+            <h3 class="projeto__nome" id="p-gestor-nome" tabindex="-1">Gestor de Demandas<span class="ponto">.</span></h3>
+            <p class="projeto__desc">Demandas com prazo e situação, sincronização com a central de chamados, apontamento de horas, meta do mês e lembretes. Tema claro e escuro.</p>
+            <p class="rotulo projeto__estado">Dados fictícios</p>
+          </div>
+          <div class="gestor__temas">
+            <div class="gestor__tema gestor__tema--claro midia" data-img="gestor-demandas/claro/01_lista_demandas" data-alt="Gestor de Demandas, tema claro: lista de demandas com prazo e situação" data-sizes="(min-width: 1980px) 1460px, (min-width: 1024px) 74vw, 90vw" style="--ar: 1600 / 900"></div>
+            <div class="gestor__tema gestor__tema--escuro midia" data-img="gestor-demandas/escuro/01_lista_demandas" data-alt="Gestor de Demandas, tema escuro: a mesma lista de demandas" data-sizes="(min-width: 1980px) 1460px, (min-width: 1024px) 74vw, 90vw" style="--ar: 1600 / 900"></div>
+          </div>
+          <div class="gestor__lembrete midia" data-img="gestor-demandas/claro/07_lembrete" data-alt="Gestor de Demandas: lembrete de apontamento de horas" data-sizes="300px" style="--ar: 620 / 620"></div>
+        </div>
+      </article>
+
+      <!-- 07 Peça Certa -->
+      <article class="projeto projeto--peca-certa" id="p-peca-certa" aria-labelledby="p-peca-certa-nome">
+        <div class="trilha trilha--projeto" aria-hidden="true"><span class="trilha__no"><span class="trilha__indice">07</span></span></div>
+        <div class="container grade">
+          <div class="projeto__texto">
+            <p class="rotulo">07 · Compra de peças · aplicativo desktop</p>
+            <h3 class="projeto__nome" id="p-peca-certa-nome" tabindex="-1">Peça Certa<span class="ponto">.</span></h3>
+            <p class="projeto__desc">Lê as peças do computador e recomenda qual memória, armazenamento, processador ou placa-mãe comprar para jogos, escritório ou edição.</p>
+            <p class="rotulo projeto__estado">Sistema real · número de série mascarado · vídeo na seção 03</p>
+            <ul class="peca__miniaturas" aria-label="Telas do fluxo">
+              <li><button class="thumb" type="button" data-lightbox="peca-certa"><span class="sr-only">Ampliar: </span><span class="midia" data-img="peca-certa/02_computador_detectado" data-alt="Peça Certa: computador detectado e escolha da peça e da finalidade" data-sizes="120px" style="--ar: 2560 / 1600"></span></button></li>
+              <li><button class="thumb" type="button" data-lightbox="peca-certa"><span class="sr-only">Ampliar: </span><span class="midia" data-img="peca-certa/03_memoria_jogos" data-alt="Peça Certa: recomendação de memória RAM para jogos" data-sizes="120px" style="--ar: 2560 / 1600"></span></button></li>
+              <li><button class="thumb" type="button" data-lightbox="peca-certa"><span class="sr-only">Ampliar: </span><span class="midia" data-img="peca-certa/07_processador_jogos" data-alt="Peça Certa: recomendação de processador para jogos" data-sizes="120px" style="--ar: 2560 / 1600"></span></button></li>
+            </ul>
+          </div>
+          <div class="peca__notebook moldura-notebook brilho">
+            <div class="moldura-notebook__tela">
+              <div class="peca__tela">
+                <!-- NC-16 (D-T8): a sequência começa em 03_memoria_jogos; 02_computador_detectado (~70% vazia) fica só na miniatura -->
+                <div class="peca__camada midia is-ativa" data-img="peca-certa/03_memoria_jogos" data-alt="Peça Certa: recomendação de memória RAM para jogos" data-sizes="(min-width: 1980px) 1170px, (min-width: 1024px) 57vw, 86vw" style="--ar: 2560 / 1600"></div>
+                <div class="peca__camada midia" data-img="peca-certa/07_processador_jogos" data-alt="Peça Certa: recomendação de processador para jogos" data-sizes="(min-width: 1980px) 1170px, (min-width: 1024px) 57vw, 86vw" style="--ar: 2560 / 1600"></div>
+              </div>
+            </div>
+            <div class="moldura-notebook__base" aria-hidden="true"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 08 MDM (menos destaque) -->
+      <article class="projeto projeto--mdm" id="p-mdm" aria-labelledby="p-mdm-nome">
+        <div class="trilha trilha--projeto" aria-hidden="true"><span class="trilha__no"><span class="trilha__indice">08</span></span></div>
+        <div class="container grade">
+          <div class="projeto__texto">
+            <p class="rotulo">08 · Mobilidade corporativa · gestão de dispositivos</p>
+            <h3 class="projeto__nome" id="p-mdm-nome" tabindex="-1">MDM<span class="ponto">.</span></h3>
+            <p class="projeto__desc">Painel para a TI cadastrar, configurar, proteger e acompanhar os celulares da empresa a distância, com aplicativo Android próprio.</p>
+            <p class="rotulo projeto__estado">1 tela real · o vídeo é animação explicativa</p>
+          </div>
+          <div class="mdm__login midia" data-img="mdm/blasync_login" data-alt="Tela de acesso do painel MDM" data-sizes="(min-width: 1980px) 870px, (min-width: 1024px) 44vw, (min-width: 768px) 55vw, 300px" style="--ar: 1774 / 887"></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================== 03 · DEMONSTRAÇÕES EM VÍDEO ===================== -->
+    <section id="videos" class="secao videos" aria-labelledby="videos-titulo">
+      <div class="trilha" aria-hidden="true">
+        <span class="trilha__linha"></span><span class="trilha__progresso"></span>
+        <span class="trilha__no" style="top: var(--sp-section)"><span class="trilha__indice">03</span></span>
+      </div>
+      <div class="container cabecalho-secao">
+        <p class="rotulo">03 / Demonstrações</p>
+        <h2 class="titulo-secao" id="videos-titulo">Demonstrações em vídeo<span class="ponto">.</span></h2>
+      </div>
+      <div class="container grade">
+        <figure class="video video--amplo" data-video-bloco>
+          <div class="video__quadro midia" style="--ar: 1920 / 1080">
+            <div data-video="peca-certa" data-nome="Peça Certa" data-desc="leg-peca-certa"></div>
+            <div class="video__cortina" aria-hidden="true"></div>
+          </div>
+          <div class="video__barra" aria-hidden="true"><span class="video__progresso"></span></div>
+          <div class="video__controles">
+            <button class="icon-btn video__botao" type="button" aria-pressed="false" aria-label="Reproduzir Peça Certa">
+              <svg class="icone-tocar" aria-hidden="true" focusable="false"><use href="#i-tocar"/></svg>
+              <svg class="icone-pausar" aria-hidden="true" focusable="false"><use href="#i-pausar"/></svg>
+              <svg class="icone-repetir" aria-hidden="true" focusable="false"><use href="#i-repetir"/></svg>
+            </button>
+            <button class="icon-btn video__som" type="button" aria-pressed="false" aria-label="Som de Peça Certa">
+              <svg class="icone-som-mudo" aria-hidden="true" focusable="false"><use href="#i-som-mudo"/></svg>
+              <svg class="icone-som-ligado" aria-hidden="true" focusable="false"><use href="#i-som-ligado"/></svg>
+            </button>
+            <p class="rotulo video__tempo"><span class="sr-only">Tempo: </span><span data-tempo>00:00 / 01:25</span></p>
+          </div>
+          <figcaption class="video__legenda">
+            <h3 class="video__nome">Peça Certa</h3>
+            <p class="video__texto" id="leg-peca-certa">Do computador detectado à recomendação da peça, em um fluxo só.</p>
+          </figcaption>
+        </figure>
+
+        <div class="videos__par">
+          <figure class="video video--par video--confeitaria" data-video-bloco>
+            <div class="video__quadro midia" style="--ar: 1920 / 1080">
+              <div data-video="confeitaria" data-nome="Confeitaria" data-desc="leg-confeitaria"></div>
+            </div>
+            <div class="video__barra" aria-hidden="true"><span class="video__progresso"></span></div>
+            <div class="video__controles">
+              <button class="icon-btn video__botao" type="button" aria-pressed="false" aria-label="Reproduzir Confeitaria">
+                <svg class="icone-tocar" aria-hidden="true" focusable="false"><use href="#i-tocar"/></svg>
+                <svg class="icone-pausar" aria-hidden="true" focusable="false"><use href="#i-pausar"/></svg>
+                <svg class="icone-repetir" aria-hidden="true" focusable="false"><use href="#i-repetir"/></svg>
+              </button>
+              <button class="icon-btn video__som" type="button" aria-pressed="false" aria-label="Som de Confeitaria">
+                <svg class="icone-som-mudo" aria-hidden="true" focusable="false"><use href="#i-som-mudo"/></svg>
+                <svg class="icone-som-ligado" aria-hidden="true" focusable="false"><use href="#i-som-ligado"/></svg>
+              </button>
+              <p class="rotulo video__tempo"><span class="sr-only">Tempo: </span><span data-tempo>00:00 / 01:07</span></p>
+            </div>
+            <figcaption class="video__legenda">
+              <h3 class="rotulo">Confeitaria · celular e painel</h3>
+              <p class="video__texto" id="leg-confeitaria">O cliente monta o bolo e envia; a confeitaria aprova no painel.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="video video--par video--mdm" data-video-bloco>
+            <div class="video__quadro midia" style="--ar: 1920 / 1080">
+              <div data-video="mdm" data-nome="MDM" data-desc="leg-mdm"></div>
+            </div>
+            <div class="video__barra" aria-hidden="true"><span class="video__progresso"></span></div>
+            <div class="video__controles">
+              <button class="icon-btn video__botao" type="button" aria-pressed="false" aria-label="Reproduzir MDM">
+                <svg class="icone-tocar" aria-hidden="true" focusable="false"><use href="#i-tocar"/></svg>
+                <svg class="icone-pausar" aria-hidden="true" focusable="false"><use href="#i-pausar"/></svg>
+                <svg class="icone-repetir" aria-hidden="true" focusable="false"><use href="#i-repetir"/></svg>
+              </button>
+              <button class="icon-btn video__som" type="button" aria-pressed="false" aria-label="Som de MDM">
+                <svg class="icone-som-mudo" aria-hidden="true" focusable="false"><use href="#i-som-mudo"/></svg>
+                <svg class="icone-som-ligado" aria-hidden="true" focusable="false"><use href="#i-som-ligado"/></svg>
+              </button>
+              <p class="rotulo video__tempo"><span class="sr-only">Tempo: </span><span data-tempo>00:00 / 01:00</span></p>
+            </div>
+            <figcaption class="video__legenda">
+              <h3 class="rotulo">MDM · animação explicativa</h3>
+              <p class="video__texto" id="leg-mdm">Animação sobre o produto. Não é gravação de tela.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 04 · GALERIA DE INTERFACES ===================== -->
+    <section id="galeria" class="secao galeria" aria-labelledby="galeria-titulo">
+      <div class="trilha" aria-hidden="true">
+        <span class="trilha__linha"></span><span class="trilha__progresso"></span>
+        <span class="trilha__no" style="top: var(--sp-section)"><span class="trilha__indice">04</span></span>
+      </div>
+      <div class="container cabecalho-secao">
+        <p class="rotulo">04 / Galeria</p>
+        <h2 class="titulo-secao" id="galeria-titulo">Interfaces<span class="ponto">.</span></h2>
+      </div>
+
+      <div class="galeria__palco">
+        <div class="carrossel" role="region" aria-roledescription="carrossel" aria-label="Interfaces em destaque">
+          <div class="carrossel__trilho" tabindex="0" data-lenis-prevent-horizontal aria-label="Interfaces em destaque, use as setas para navegar">
+            <div class="carrossel__slide so-desktop" role="group" aria-roledescription="slide" aria-label="1 de 7"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="leque"><span class="sr-only">Ampliar: </span><span class="midia" data-img="kanban/13_indicadores" data-max="960" data-alt="Quadro de Análises: indicadores de utilização, ociosidade e disponibilidade por equipamento" data-sizes="(min-width: 768px) 560px, 300px" style="--ar: 1600 / 900"></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="2 de 7"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="leque"><span class="sr-only">Ampliar: </span><span class="midia" data-img="mobilab/23_extra_motoristas" data-max="960" data-alt="Mobilab: cadastro de motoristas" data-sizes="(min-width: 768px) 560px, 300px" style="--ar: 1600 / 900"></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="3 de 7"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="leque"><span class="sr-only">Ampliar: </span><span class="midia" data-img="diagnostico/15_relatorio" data-max="960" data-alt="Diagnóstico do Computador: relatório completo para enviar à TI" data-sizes="(min-width: 768px) 560px, 300px" style="--ar: 2000 / 1125"></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="4 de 7"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="leque"><span class="sr-only">Ampliar: </span><span class="midia" data-img="barbearia/img13" data-max="960" data-alt="Painel da barbearia: caixa com uma comanda aberta" data-sizes="(min-width: 768px) 560px, 300px" style="--ar: 1440 / 900"></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="5 de 7"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="leque"><span class="sr-only">Ampliar: </span><span class="midia" data-img="peca-certa/09_meu_computador" data-max="960" data-alt="Peça Certa: resumo das peças do computador" data-sizes="(min-width: 768px) 560px, 300px" style="--ar: 2560 / 1610"></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="6 de 7"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="leque"><span class="sr-only">Ampliar: </span><span class="midia" data-img="diagnostico/08_processador_rede" data-max="960" data-alt="Diagnóstico do Computador: processador, placa de vídeo, placa-mãe e rede" data-sizes="(min-width: 768px) 560px, 300px" style="--ar: 2000 / 1125"></span></button></div></div>
+            <div class="carrossel__slide so-desktop" role="group" aria-roledescription="slide" aria-label="7 de 7"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="leque"><span class="sr-only">Ampliar: </span><span class="midia" data-img="mobilab/18_historico" data-max="960" data-alt="Mobilab: histórico e trilha de auditoria" data-sizes="(min-width: 768px) 560px, 300px" style="--ar: 1600 / 900"></span></button></div></div>
+          </div>
+          <div class="carrossel__controles">
+            <button class="icon-btn" type="button" data-carrossel="anterior" aria-label="Interface anterior"><svg aria-hidden="true" focusable="false"><use href="#i-seta-esquerda"/></svg></button>
+            <p class="rotulo carrossel__contador" aria-hidden="true">04 / 07</p>
+            <button class="icon-btn" type="button" data-carrossel="proximo" aria-label="Próxima interface"><svg aria-hidden="true" focusable="false"><use href="#i-seta-direita"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carrossel de telas no celular (pedido do dono, 2026-12-24): o mesmo carrossel com profundidade, sem leque -->
+      <div class="galeria__celulares">
+        <div class="container cabecalho-sub">
+          <p class="rotulo">No celular</p>
+          <h3 class="galeria__subtitulo">Telas no celular<span class="ponto">.</span></h3>
+        </div>
+        <div class="carrossel carrossel--celulares" role="region" aria-roledescription="carrossel" aria-label="Telas no celular">
+          <div class="carrossel__trilho" tabindex="0" data-lenis-prevent-horizontal aria-label="Telas no celular, use as setas para navegar">
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="1 de 9"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="celulares"><span class="sr-only">Ampliar: </span><span class="moldura-celular"><span class="midia" data-img="confeitaria/06-bolo-exemplos" data-alt="Confeitaria no celular: exemplos de bolo para começar o pedido" data-sizes="(min-width: 768px) 260px, 220px" style="--ar: 600 / 1298"></span></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="2 de 9"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="celulares"><span class="sr-only">Ampliar: </span><span class="moldura-celular"><span class="midia" data-img="barbearia/img04" data-alt="Barbearia no celular: escolha do dia e do horário, passo 3 de 5" data-sizes="(min-width: 768px) 260px, 220px" style="--ar: 520 / 1125"></span></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="3 de 9"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="celulares"><span class="sr-only">Ampliar: </span><span class="moldura-celular"><span class="midia" data-img="confeitaria/07-montador-tamanho" data-alt="Montador do bolo no celular: escolha do tamanho e dos andares" data-sizes="(min-width: 768px) 260px, 220px" style="--ar: 600 / 1298"></span></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="4 de 9"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="celulares"><span class="sr-only">Ampliar: </span><span class="moldura-celular"><span class="midia" data-img="barbearia/img07" data-alt="Barbearia no celular: produtos para reservar e retirar no dia" data-sizes="(min-width: 768px) 260px, 220px" style="--ar: 520 / 1125"></span></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="5 de 9"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="celulares"><span class="sr-only">Ampliar: </span><span class="moldura-celular"><span class="midia" data-img="confeitaria/15-pedido-acompanhamento" data-alt="Confeitaria no celular: acompanhamento do pedido por etapas" data-sizes="(min-width: 768px) 260px, 220px" style="--ar: 600 / 1298"></span></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="6 de 9"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="celulares"><span class="sr-only">Ampliar: </span><span class="moldura-celular"><span class="midia" data-img="barbearia/img08" data-alt="Painel do barbeiro no celular: agenda com horários aguardando confirmação" data-sizes="(min-width: 768px) 260px, 220px" style="--ar: 520 / 1125"></span></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="7 de 9"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="celulares"><span class="sr-only">Ampliar: </span><span class="moldura-celular"><span class="midia" data-img="confeitaria/10-sacola" data-alt="Confeitaria no celular: sacola com o pedido antes do orçamento" data-sizes="(min-width: 768px) 260px, 220px" style="--ar: 600 / 1298"></span></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="8 de 9"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="celulares"><span class="sr-only">Ampliar: </span><span class="moldura-celular"><span class="midia" data-img="barbearia/img06" data-alt="Barbearia no celular: pagamento do horário por PIX" data-sizes="(min-width: 768px) 260px, 220px" style="--ar: 520 / 1125"></span></span></button></div></div>
+            <div class="carrossel__slide" role="group" aria-roledescription="slide" aria-label="9 de 9"><div class="carrossel__carta"><button class="thumb" type="button" data-lightbox="celulares"><span class="sr-only">Ampliar: </span><span class="moldura-celular"><span class="midia" data-img="confeitaria/20-pix" data-alt="Confeitaria no celular: pagamento do sinal por PIX" data-sizes="(min-width: 768px) 260px, 220px" style="--ar: 600 / 1298"></span></span></button></div></div>
+          </div>
+          <div class="carrossel__controles">
+            <button class="icon-btn" type="button" data-carrossel="anterior" aria-label="Tela de celular anterior"><svg aria-hidden="true" focusable="false"><use href="#i-seta-esquerda"/></svg></button>
+            <p class="rotulo carrossel__contador" aria-hidden="true">05 / 09</p>
+            <button class="icon-btn" type="button" data-carrossel="proximo" aria-label="Próxima tela de celular"><svg aria-hidden="true" focusable="false"><use href="#i-seta-direita"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <ul class="container grade mosaico" aria-label="Mosaico de interfaces">
+        <li class="mosaico__item mosaico__item--1"><button class="thumb" type="button" data-lightbox="mosaico"><span class="sr-only">Ampliar: </span><span class="midia" data-img="peca-certa/08_placa_mae_jogos" data-alt="Peça Certa: recomendação de placa-mãe com avisos de compatibilidade" data-sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 90vw" style="--ar: 2560 / 2358"></span></button></li>
+        <li class="mosaico__item mosaico__item--2"><button class="thumb" type="button" data-lightbox="mosaico"><span class="sr-only">Ampliar: </span><span class="midia" data-img="barbearia/img11" data-alt="Painel da barbearia: agenda geral com horários confirmados" data-sizes="(min-width: 1024px) 40vw, (min-width: 768px) 45vw, 70vw" style="--ar: 1440 / 900"></span></button></li>
+        <li class="mosaico__item mosaico__item--3 mosaico__item--alto"><button class="thumb" type="button" data-lightbox="mosaico"><span class="sr-only">Ampliar: </span><span class="midia" data-img="barbearia/img14" data-alt="Barbearia no celular: pagamento por PIX com QR Code" data-sizes="(min-width: 1024px) 200px, (min-width: 768px) 170px, 165px" style="--ar: 760 / 1267; --max: 380px"></span></button></li>
+        <li class="mosaico__item mosaico__item--4"><button class="thumb" type="button" data-lightbox="mosaico"><span class="sr-only">Ampliar: </span><span class="midia" data-img="confeitaria/24-painel-financeiro" data-alt="Painel da confeitaria: financeiro com entradas e saídas do período" data-sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 90vw" style="--ar: 1200 / 755"></span></button></li>
+        <li class="mosaico__item mosaico__item--5"><button class="thumb" type="button" data-lightbox="mosaico"><span class="sr-only">Ampliar: </span><span class="midia" data-img="kanban/18_trilha" data-alt="Quadro de Análises: trilha de auditoria das ações" data-sizes="(min-width: 1024px) 40vw, (min-width: 768px) 45vw, 70vw" style="--ar: 1600 / 900"></span></button></li>
+        <li class="mosaico__item mosaico__item--6"><button class="thumb" type="button" data-lightbox="mosaico"><span class="sr-only">Ampliar: </span><span class="midia" data-img="kanban/10_manutencao" data-alt="Quadro de Análises: colocar um equipamento em manutenção" data-sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 90vw" style="--ar: 1600 / 900"></span></button></li>
+        <li class="mosaico__item mosaico__item--7"><button class="thumb" type="button" data-lightbox="mosaico"><span class="sr-only">Ampliar: </span><span class="midia" data-img="confeitaria/22-painel-categoria" data-alt="Painel da confeitaria: edição de categorias e produtos" data-sizes="(min-width: 1024px) 37vw, (min-width: 768px) 45vw, 70vw" style="--ar: 1200 / 755"></span></button></li>
+        <li class="mosaico__item mosaico__item--8"><button class="thumb" type="button" data-lightbox="mosaico"><span class="sr-only">Ampliar: </span><span class="midia" data-img="gestor-demandas/escuro/08_config_agidesk" data-alt="Gestor de Demandas, tema escuro: configurações da sincronização com a central de chamados" data-sizes="(min-width: 1024px) 52vw, (min-width: 768px) 45vw, 90vw" style="--ar: 1600 / 900"></span></button></li>
+        <li class="mosaico__item mosaico__item--9"><button class="thumb" type="button" data-lightbox="mosaico"><span class="sr-only">Ampliar: </span><span class="midia" data-img="diagnostico/13_falhas" data-alt="Diagnóstico do Computador: falhas registradas" data-sizes="(min-width: 1024px) 37vw, (min-width: 768px) 45vw, 70vw" style="--ar: 2000 / 1125"></span></button></li>
+      </ul>
+    </section>
+
+    <!-- ===================== 05 · CONTATO E CTA ===================== -->
+    <section id="contato" class="secao contato" aria-labelledby="contato-titulo">
+      <div class="contato__revelar" aria-hidden="true"></div>
+      <div class="trilha trilha--contato" aria-hidden="true">
+        <span class="trilha__linha"></span><span class="trilha__progresso"></span>
+        <span class="trilha__no" style="top: var(--sp-section)"><span class="trilha__indice">05</span></span>
+        <span class="trilha__dobra"></span>
+      </div>
+      <div class="container grade contato__grade">
+        <div class="contato__texto">
+          <p class="rotulo">05 / Contato</p>
+          <h2 class="contato__titulo titulo-display" id="contato-titulo">Tem um processo para organizar<span class="ponto">?</span></h2>
+          <p class="lead">Conte o que a sua empresa precisa. A conversa começa pelo WhatsApp ou pelo LinkedIn, direto com a Blasync.</p>
+          <div class="contato__acoes">
+            <a class="btn btn--primario" id="cta-whatsapp" href="https://wa.me/5575983472359" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp <svg class="btn__seta" aria-hidden="true" focusable="false"><use href="#i-seta-direita"/></svg><span class="sr-only"> (abre em nova aba)</span></a>
+            <a class="btn btn--secundario btn--seta-diagonal" href="https://www.linkedin.com/in/alysonjesus" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="btn__seta" aria-hidden="true" focusable="false"><use href="#i-seta-diagonal"/></svg><span class="sr-only"> (abre em nova aba)</span></a>
+          </div>
+        </div>
+        <div class="contato__simbolo midia-solta" data-img="marca/blasync-simbolo" data-alt="" data-sizes="(min-width: 1024px) 300px, 100px" style="--ar: 600 / 460"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__grade">
+      <span class="rodape__wordmark midia-solta" data-img="marca/blasync-wordmark" data-alt="Blasync Technology" data-sizes="120px" style="--ar: 899 / 176"></span>
+      <p class="rotulo rodape__copia">© 2026 Blasync Technology</p>
+      <a class="rotulo rodape__topo" href="#inicio">Voltar ao topo <svg aria-hidden="true" focusable="false"><use href="#i-seta-cima"/></svg></a>
+      <p class="rodape__privacidade">Este site não usa cookies nem rastreadores. Os links de WhatsApp e LinkedIn levam a serviços de terceiros, sob as políticas deles.</p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-titulo">
+    <div class="lightbox__conteudo">
+      <h2 class="sr-only" id="lightbox-titulo">Visualização ampliada</h2>
+      <div class="lightbox__palco" data-lightbox-palco></div>
+      <div class="lightbox__barra">
+        <p class="rotulo lightbox__legenda" data-lightbox-legenda aria-live="polite"></p>
+        <button class="icon-btn" type="button" data-lightbox-acao="anterior" aria-label="Imagem anterior"><svg aria-hidden="true" focusable="false"><use href="#i-seta-esquerda"/></svg></button>
+        <p class="rotulo lightbox__contador" data-lightbox-contador aria-hidden="true">01 / 01</p>
+        <button class="icon-btn" type="button" data-lightbox-acao="proximo" aria-label="Próxima imagem"><svg aria-hidden="true" focusable="false"><use href="#i-seta-direita"/></svg></button>
+        <button class="icon-btn" type="button" data-lightbox-acao="fechar" aria-label="Fechar visualização ampliada"><svg aria-hidden="true" focusable="false"><use href="#i-fechar"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script type="module" src="js/captura.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
