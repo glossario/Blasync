@@ -1,6 +1,7 @@
 import { infoVetor, urlMidia } from '../midia.js';
 import { CAPTURA } from '../captura.js';
 import { revelacao } from './reveal-contato.js';
+import { faixaEscura } from './reveal-celulares.js';
 // Marca para fundo claro (12b). O dono escolheu a opção B em 2026-12-20; o atributo <html data-marca-clara="b"> foi
 // ligado fora do Front (veio com a decisão, registrada no 14). Vazio = desligado (navbar escura em toda a página, C-06).
 // - Opção ligada (b): SVG do pipeline, lido do manifest (lista "vetores", id marca/blasync-wordmark-clara), NC-19.
@@ -56,8 +57,9 @@ export function initMarcaClara(raiz) {
     const h = header.offsetHeight;
     const g = galeria.getBoundingClientRect();
     // A faixa escura dos celulares, no meio da Galeria, também deixa a navbar escura quando passa por trás dela
+    // Com o reveal ligado, vale a parte já escura da camada; sem ele, a caixa da faixa
     const c = celulares?.getBoundingClientRect();
-    const sobreFaixa = Boolean(c) && c.top < h && c.bottom > 0;
+    const sobreFaixa = faixaEscura.cobre(h) ?? (Boolean(c) && c.top < h && c.bottom > 0);
     const clara = Boolean(img) && g.top <= 0 && g.bottom >= h && !sobreFaixa && revelacao.topoEscuro() > h;
     header.classList.toggle('navbar--clara', clara);
   };

@@ -15,6 +15,7 @@ import { initEntradas } from './efeitos/entradas.js';
 import { initVideoSequencia } from './efeitos/video-sequencia.js';
 import { initCarrossel, initLeque, prepararCircular, initRolagemCarrossel } from './efeitos/leque-carrossel.js';
 import { initRevealContato } from './efeitos/reveal-contato.js';
+import { initRevealCelulares } from './efeitos/reveal-celulares.js';
 import { initTrilha, posicionarTrilha } from './efeitos/trilha.js';
 import { initNavbar, initNavAtivo } from './efeitos/navbar.js';
 import { initMarcaClara } from './efeitos/marca-clara.js';
@@ -120,6 +121,8 @@ async function iniciar() {
       // rolando, os dois carrosséis da Galeria passam as cartas e a página segue (pedido do dono, 2026-12-24)
       alto ? initRolagemCarrossel(raiz, { carrossel, bloco: '.galeria__palco', inicio: Math.floor((carrossel.total() - 1) / 2) }) : () => {},
       alto ? initRolagemCarrossel(raiz, { carrossel: celulares, bloco: '.galeria__celulares' }) : () => {},
+      // depois do pin dos celulares: o trigger de saída (mosaico) é medido já com o espaço do pin
+      initRevealCelulares(raiz, { desktop }),
       initRevealContato(raiz, { desktop }),
       initTrilha(raiz, { lenis: fimLenis.lenis }),
       initNavbar(raiz),

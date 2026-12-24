@@ -109,6 +109,19 @@
   background: var(--c-bg);
   color: var(--c-text);
 }
+/* Dark Mode Reveal da faixa (reveal-celulares.js): com o efeito, o escuro vem de uma camada que passa 1 tela acima e
+   1 abaixo da faixa e abre/fecha em círculo. z-index 4: acima das cartas do leque (3) e do mosaico (2–3) */
+.galeria__celulares.fx-faixa { z-index: 4; background: transparent; }
+.galeria__escuro {
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  top: -100svh;
+  bottom: -100svh;
+  background: var(--c-bg);
+  pointer-events: none;
+}
 .galeria .galeria__celulares .rotulo { color: var(--c-text-3); }
 .galeria .galeria__celulares .carrossel__contador { color: var(--c-text-2); }
 .galeria .galeria__celulares :focus-visible { outline-color: var(--c-accent-2); }
