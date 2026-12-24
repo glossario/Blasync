@@ -99,7 +99,24 @@
 }
 
 /* ---------- Carrossel de telas no celular (pedido do dono, 2026-12-24) ---------- */
-.galeria__celulares { margin-bottom: var(--sp-section); }
+/* Faixa escura no meio da Galeria (pedido do dono, 2026-12-24): leque claro → celulares no escuro → mosaico claro.
+   z-index 2, depois da trilha no DOM: a faixa cobre a trilha clara da Galeria em vez de cruzá-la */
+.galeria__celulares {
+  position: relative;
+  z-index: 2;
+  margin-bottom: var(--sp-section);
+  padding-block: var(--s-9);
+  background: var(--c-bg);
+  color: var(--c-text);
+}
+.galeria .galeria__celulares .rotulo { color: var(--c-text-3); }
+.galeria .galeria__celulares .carrossel__contador { color: var(--c-text-2); }
+.galeria .galeria__celulares :focus-visible { outline-color: var(--c-accent-2); }
+.galeria .galeria__celulares .midia { background: var(--c-surface-1); border-color: var(--c-line); }
+.galeria .galeria__celulares .icon-btn { color: var(--c-text); border-color: var(--c-line-strong); }
+@media (hover: hover) and (pointer: fine) {
+  .galeria .galeria__celulares .icon-btn:not([disabled]):hover { background: var(--c-surface-2); }
+}
 .cabecalho-sub { display: flex; flex-direction: column; gap: var(--s-3); }
 .galeria__subtitulo { font-size: var(--fs-h3-sm); line-height: var(--lh-h3); letter-spacing: var(--tr-h3); font-weight: var(--fw-h3); }
 .carrossel--celulares { --carta: min(58vw, 14rem); }

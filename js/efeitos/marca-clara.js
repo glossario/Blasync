@@ -32,6 +32,7 @@ export function initMarcaClara(raiz) {
 
   const header = raiz.querySelector('#navbar');
   const galeria = raiz.querySelector('#galeria');
+  const celulares = galeria.querySelector('.galeria__celulares');
   let img = null;
   const criar = () => {
     if (img) return;
@@ -54,7 +55,10 @@ export function initMarcaClara(raiz) {
     quadro = 0;
     const h = header.offsetHeight;
     const g = galeria.getBoundingClientRect();
-    const clara = Boolean(img) && g.top <= 0 && g.bottom >= h && revelacao.topoEscuro() > h;
+    // A faixa escura dos celulares, no meio da Galeria, também deixa a navbar escura quando passa por trás dela
+    const c = celulares?.getBoundingClientRect();
+    const sobreFaixa = Boolean(c) && c.top < h && c.bottom > 0;
+    const clara = Boolean(img) && g.top <= 0 && g.bottom >= h && !sobreFaixa && revelacao.topoEscuro() > h;
     header.classList.toggle('navbar--clara', clara);
   };
   function pedir() { if (!quadro) quadro = requestAnimationFrame(avaliar); }
